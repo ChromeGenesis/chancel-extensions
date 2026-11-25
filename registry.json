@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "url": "https://raw.githubusercontent.com/ChromeGenesis/rhema-extensions/main/extensions/lyrics.json",
+      "sha256": "7beeac7b59320a99d30d013c1dd3e4bde3c0448977325cb0f14f69a37542e493",
+      "manifest": {
+        "id": "rhema-lyrics",
+        "name": "Rhema Lyrics",
+        "version": "1.0.0",
+        "author": "Rhema",
+        "description": "Lyrics for the bundled metadata-only song catalog",
+        "capabilities": [
+          "lyrics_provider"
+        ],
+        "permissions": {
+          "network": [
+            "raw.githubusercontent.com"
+          ]
+        },
+        "minAppVersion": "1.0.0"
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ChromeGenesis/rhema-extensions/main/extensions/scripture.json",
+      "sha256": "6e7543e28a99068737416eb0e88fc64714441720a2fc02eb9e6eedc7c6e589c8",
+      "manifest": {
+        "id": "rhema-scripture",
+        "name": "Rhema Public Domain Bible",
+        "version": "1.0.0",
+        "author": "Rhema",
+        "description": "Public-domain KJV and ASV translations",
+        "capabilities": [
+          "scripture_provider"
+        ],
+        "permissions": {
+          "network": [
+            "raw.githubusercontent.com"
+          ]
+        },
+        "minAppVersion": "1.0.0"
+      }
+    }
+  ]
+}

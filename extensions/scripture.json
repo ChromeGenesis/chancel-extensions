@@ -1,0 +1,24 @@
+{
+  "manifest": {
+    "id": "rhema-scripture",
+    "name": "Rhema Public Domain Bible",
+    "version": "1.0.0",
+    "author": "Rhema",
+    "description": "Public-domain KJV and ASV translations",
+    "capabilities": [
+      "scripture_provider"
+    ],
+    "permissions": {
+      "network": [
+        "raw.githubusercontent.com"
+      ]
+    },
+    "minAppVersion": "1.0.0"
+  },
+  "source": {
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/ChromeGenesis/rhema-extensions/main/content/scripture.json",
+    "version": "1",
+    "checksum": "9250738b0c313f4624a686ea45005ec2f1ec5c0cf7f53b16ecfb4d4cbc20caea"
+  }
+}

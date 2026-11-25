@@ -1,0 +1,24 @@
+{
+  "manifest": {
+    "id": "rhema-lyrics",
+    "name": "Rhema Lyrics",
+    "version": "1.0.0",
+    "author": "Rhema",
+    "description": "Lyrics for the bundled metadata-only song catalog",
+    "capabilities": [
+      "lyrics_provider"
+    ],
+    "permissions": {
+      "network": [
+        "raw.githubusercontent.com"
+      ]
+    },
+    "minAppVersion": "1.0.0"
+  },
+  "source": {
+    "kind": "url",
+    "url": "https://raw.githubusercontent.com/ChromeGenesis/rhema-extensions/main/content/lyrics.json",
+    "version": "1",
+    "checksum": "f9853c3483a4e773416a442080355ddd7f47c88180afd5e1a489e4567475964a"
+  }
+}
