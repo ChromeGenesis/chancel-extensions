@@ -1,38 +1,64 @@
-# Rhema extensions
+# Rhema extension registry
 
-Content for the clean Rhema app. Rhema itself ships only a metadata-only song
-catalog (titles and artists). These extensions supply the text.
+Content for the clean Rhema app. Rhema ships only a metadata-only song catalog
+(titles and artists). These extensions supply the text.
 
-## Use
+**Live registry:** `https://rhema-extensions.web.app`
+
+## Use it
 
 1. Open Rhema → Settings → Extensions.
-2. Add this registry URL:
+2. Add `https://rhema-extensions.web.app` (or the full `/registry.json` URL).
+3. Install **Rhema Lyrics** and **Rhema Public Domain Bible**.
+4. Enable them. Content is downloaded once into Rhema's local SQLite cache;
+   after that it works offline.
 
-   `https://rhema-extensions.web.app/registry.json`
+## What is in this repo
 
-3. Install **Rhema Lyrics** to fill lyrics for the bundled catalog, and
-   **Rhema Public Domain Bible** for KJV/ASV translations.
-4. Enable them. Content is downloaded once into Rhema's local cache; after
-   that it works offline.
+- `content/*.json` — the actual data (lyrics, Bible verses). Plain records.
+- `extensions/*.json` — tiny package descriptors pointing at a content URL.
+- `registry.json` — list of packages with their URLs and sha256 checksums.
+- `public/` — copy of those files for Firebase Hosting.
+- `scripts/update_checksums.py` — regenerates checksums and `public/`.
 
-## What is here
-
-- `registry.json` — list of packages, their URLs and sha256 checksums.
-- `extensions/*.json` — small package descriptors pointing at content.
-- `content/lyrics.json` — lyrics matched to the bundled song catalog by title and artist.
-- `content/scripture.json` — public-domain KJV and ASV verses.
+Rhema never reads the JSON at runtime after install. It downloads once and
+builds a local SQLite cache with FTS indexes.
 
 ## Add your own extension
 
-1. Put your content JSON in `content/`.
-2. Add a package descriptor in `extensions/` with a `source` pointing at the raw content URL.
+1. Put your content JSON in `content/`, e.g. `content/my-songs.json`.
+2. Copy `extensions/lyrics.json` to `extensions/my-songs.json` and edit:
+   - `manifest.id`, `name`, `capabilities`
+   - `source.url` → `https://rhema-extensions.web.app/content/my-songs.json`
+   - `source.version` → `1` (bump this when content changes)
 3. Run `python3 scripts/update_checksums.py`.
 4. Open a pull request.
 
-See the full author guide in the main repo: `docs/EXTENSIONS.md`.
+Package limits: 256 KB. Content limit: 64 MB. Suggested max 20,000 songs per
+extension. Full author guide: `docs/EXTENSIONS.md` in the main Rhema repo.
 
-## Notes
+## Host your own copy
 
-Files are served through GitHub raw URLs — no server to run. Each package
-carries a sha256 of its content, and the registry carries a sha256 of each
-package, so Rhema verifies both before using anything.
+Everything is static files — no server code.
+
+1. Create a Firebase project at https://console.firebase.google.com/
+   (Spark plan needs no payment method).
+2. Enable **Hosting** in that project.
+3. Edit `.firebaserc` to your project id.
+4. Set your URL and regenerate everything:
+
+   ```bash
+   export RHEMA_EXTENSIONS_BASE_URL="https://YOUR-PROJECT.web.app"
+   python3 scripts/update_checksums.py
+   ```
+
+5. Deploy:
+
+   ```bash
+   firebase deploy --only hosting
+   ```
+
+6. Share `https://YOUR-PROJECT.web.app` as the registry URL in Rhema.
+
+Changing content later: edit the file, bump `source.version`, run the script,
+deploy again. Users re-download once because the version changed.
