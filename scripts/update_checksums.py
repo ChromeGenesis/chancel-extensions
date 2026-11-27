@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://raw.githubusercontent.com/ChromeGenesis/rhema-extensions/main"
+BASE = "https://rhema-extensions.web.app"
 
 
 def sha(path: Path) -> str:

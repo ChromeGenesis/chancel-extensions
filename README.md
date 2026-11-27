@@ -8,7 +8,7 @@ catalog (titles and artists). These extensions supply the text.
 1. Open Rhema → Settings → Extensions.
 2. Add this registry URL:
 
-   `https://raw.githubusercontent.com/ChromeGenesis/rhema-extensions/main/registry.json`
+   `https://rhema-extensions.web.app/registry.json`
 
 3. Install **Rhema Lyrics** to fill lyrics for the bundled catalog, and
    **Rhema Public Domain Bible** for KJV/ASV translations.
