@@ -39,6 +39,26 @@
         },
         "minAppVersion": "1.0.0"
       }
+    },
+    {
+      "url": "https://rhema-extensions.web.app/extensions/translations-other.json",
+      "sha256": "3704962948936a0fb5869f28237008195cd8e7579baaf1201d85938cf81f541c",
+      "manifest": {
+        "id": "rhema-other-translations",
+        "name": "Rhema Other Translations",
+        "version": "1.0.0",
+        "author": "Rhema",
+        "description": "NIV, NLT, AMP, NKJV, MSG and BSB translations",
+        "capabilities": [
+          "scripture_provider"
+        ],
+        "permissions": {
+          "network": [
+            "rhema-extensions.web.app"
+          ]
+        },
+        "minAppVersion": "1.0.0"
+      }
     }
   ]
 }

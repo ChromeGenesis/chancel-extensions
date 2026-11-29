@@ -1,0 +1,24 @@
+{
+  "manifest": {
+    "id": "rhema-other-translations",
+    "name": "Rhema Other Translations",
+    "version": "1.0.0",
+    "author": "Rhema",
+    "description": "NIV, NLT, AMP, NKJV, MSG and BSB translations",
+    "capabilities": [
+      "scripture_provider"
+    ],
+    "permissions": {
+      "network": [
+        "rhema-extensions.web.app"
+      ]
+    },
+    "minAppVersion": "1.0.0"
+  },
+  "source": {
+    "kind": "url",
+    "url": "https://rhema-extensions.web.app/content/translations-other.json",
+    "version": "1",
+    "checksum": "83e92801f508adc51a58619d9aa71d7416c232bf755a0d0619f77c8af585b450"
+  }
+}
