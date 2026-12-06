@@ -10,7 +10,7 @@
     ],
     "permissions": {
       "network": [
-        "raw.githubusercontent.com"
+        "rhema-extensions.web.app"
       ]
     },
     "minAppVersion": "1.0.0"

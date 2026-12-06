@@ -2,7 +2,7 @@
   "entries": [
     {
       "url": "https://rhema-extensions.web.app/extensions/lyrics.json",
-      "sha256": "8797ad75dae7ca756c2d0be683a485a531b08e736c1280fa31fc6bd0e3c0d4f0",
+      "sha256": "0c86b3b7289a1a85ba7dbc72e40c365cb21514fd3b284f757d0da66ef382bdc6",
       "manifest": {
         "id": "rhema-lyrics",
         "name": "Rhema Lyrics",
@@ -14,7 +14,7 @@
         ],
         "permissions": {
           "network": [
-            "raw.githubusercontent.com"
+            "rhema-extensions.web.app"
           ]
         },
         "minAppVersion": "1.0.0"
@@ -22,7 +22,7 @@
     },
     {
       "url": "https://rhema-extensions.web.app/extensions/scripture.json",
-      "sha256": "48d7e1955d3509569fbd85144149917f3644c78a7b797fd4e7c5ee35dbcff85b",
+      "sha256": "54a8209e1db37dbe362059f40f6266355b693516821018415de4b8ca8cc45df7",
       "manifest": {
         "id": "rhema-scripture",
         "name": "Rhema Public Domain Bible",
@@ -34,7 +34,7 @@
         ],
         "permissions": {
           "network": [
-            "raw.githubusercontent.com"
+            "rhema-extensions.web.app"
           ]
         },
         "minAppVersion": "1.0.0"
