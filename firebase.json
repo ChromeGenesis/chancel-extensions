@@ -19,6 +19,22 @@
           ]
         }
       ]
+    },
+    {
+      "target": "rhema-extensions",
+      "public": "legacy",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "redirects": [
+        {
+          "source": "/**",
+          "destination": "https://chancel-extensions.web.app/:splat",
+          "type": 301
+        }
+      ]
     }
   ]
 }

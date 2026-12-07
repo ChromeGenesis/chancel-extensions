@@ -7,6 +7,9 @@
       "hosting": {
         "chancel-extensions": [
           "chancel-extensions"
+        ],
+        "rhema-extensions": [
+          "rhema-extensions"
         ]
       }
     }

@@ -1,8 +1,8 @@
 {
   "entries": [
     {
-      "url": "https://chancel-extensions.web.app/extensions/lyrics.json",
-      "sha256": "8843da2377f8512bd2b9adb1d01693b5e5fa7fb81d89aa23f7e40baaf2b4260a",
+      "url": "https://rhema-extensions.web.app/extensions/lyrics.json",
+      "sha256": "45d51671f525854b68d4b666595cc73d8aa305ab93c63a8b45079bce6ae9e762",
       "manifest": {
         "id": "chancel-lyrics",
         "name": "Chancel Lyrics",
@@ -14,15 +14,15 @@
         ],
         "permissions": {
           "network": [
-            "rhema-extensions.web.app"
+            "chancel-extensions.web.app"
           ]
         },
         "minAppVersion": "1.0.0"
       }
     },
     {
-      "url": "https://chancel-extensions.web.app/extensions/scripture.json",
-      "sha256": "086226236a2fc7b09d92bc4d55eec472e5baca4b863f647297e4624d0208a369",
+      "url": "https://rhema-extensions.web.app/extensions/scripture.json",
+      "sha256": "4188f3da4f54dae8a3d2c288253b27637eced841850f6afac1d7c4a8760b3c73",
       "manifest": {
         "id": "chancel-scripture",
         "name": "Chancel Public Domain Bible",
@@ -34,15 +34,15 @@
         ],
         "permissions": {
           "network": [
-            "rhema-extensions.web.app"
+            "chancel-extensions.web.app"
           ]
         },
         "minAppVersion": "1.0.0"
       }
     },
     {
-      "url": "https://chancel-extensions.web.app/extensions/translations-other.json",
-      "sha256": "71b2f7b3f4fbca4bb586ba456490cb6ddce16d46eb23c9913bb89d0699f860c0",
+      "url": "https://rhema-extensions.web.app/extensions/translations-other.json",
+      "sha256": "e497d1d86468af7177b978e58d9ad6162f2148e3f3b89b5ddf920c74f81c7bd9",
       "manifest": {
         "id": "chancel-other-translations",
         "name": "Chancel Other Translations",
@@ -54,7 +54,7 @@
         ],
         "permissions": {
           "network": [
-            "rhema-extensions.web.app"
+            "chancel-extensions.web.app"
           ]
         },
         "minAppVersion": "1.0.0"
