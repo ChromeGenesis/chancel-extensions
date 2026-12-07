@@ -17,7 +17,7 @@
   },
   "source": {
     "kind": "url",
-    "url": "https://rhema-extensions.web.app/content/lyrics.json",
+    "url": "https://chancel-extensions.web.app/content/lyrics.json",
     "version": "1",
     "checksum": "f9853c3483a4e773416a442080355ddd7f47c88180afd5e1a489e4567475964a"
   }

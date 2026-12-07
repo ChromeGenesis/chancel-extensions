@@ -1,3 +1,14 @@
 {
-  "projects": {"default": "rhema-extensions"}
+  "projects": {
+    "default": "rhema-extensions"
+  },
+  "targets": {
+    "rhema-extensions": {
+      "hosting": {
+        "chancel-extensions": [
+          "chancel-extensions"
+        ]
+      }
+    }
+  }
 }

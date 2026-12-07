@@ -1,4 +1,4 @@
-# Host migration: rhema-extensions.web.app → chancel-extensions.web.app
+# Host migration: chancel-extensions.web.app → chancel-extensions.web.app
 
 The GitHub repo is now `ChromeGenesis/chancel-extensions`, and the packages are
 Chancel-branded (`chancel-lyrics`, `chancel-scripture`,

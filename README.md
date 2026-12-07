@@ -3,7 +3,7 @@
 Content for Chancel. Chancel ships only a metadata-only song catalog
 (titles and artists). These extensions supply the text.
 
-**Live registry:** `https://rhema-extensions.web.app`
+**Live registry:** `https://chancel-extensions.web.app`
 
 The Firebase project ID is immutable, so the hosting domain keeps the old name
 even though the repository and packages are now Chancel-branded.
@@ -11,7 +11,7 @@ even though the repository and packages are now Chancel-branded.
 ## Use it
 
 1. Open Chancel → Settings → Extensions.
-2. Add `https://rhema-extensions.web.app` (or the full `/registry.json` URL).
+2. Add `https://chancel-extensions.web.app` (or the full `/registry.json` URL).
 3. Install **Chancel Lyrics** and **Chancel Public Domain Bible**.
 4. Enable them. Content is downloaded once into Chancel's local SQLite cache;
    after that it works offline.
@@ -32,7 +32,7 @@ builds a local SQLite cache with FTS indexes.
 1. Put your content JSON in `content/`, e.g. `content/my-songs.json`.
 2. Copy `extensions/lyrics.json` to `extensions/my-songs.json` and edit:
    - `manifest.id`, `name`, `capabilities`
-   - `source.url` → `https://rhema-extensions.web.app/content/my-songs.json`
+   - `source.url` → `https://chancel-extensions.web.app/content/my-songs.json`
    - `source.version` → `1` (bump this when content changes)
 3. Run `python3 scripts/update_checksums.py`.
 4. Open a pull request.
