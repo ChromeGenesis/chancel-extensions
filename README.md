@@ -1,16 +1,19 @@
-# Rhema extension registry
+# Chancel extension registry
 
-Content for the clean Rhema app. Rhema ships only a metadata-only song catalog
+Content for Chancel. Chancel ships only a metadata-only song catalog
 (titles and artists). These extensions supply the text.
 
 **Live registry:** `https://rhema-extensions.web.app`
 
+The Firebase project ID is immutable, so the hosting domain keeps the old name
+even though the repository and packages are now Chancel-branded.
+
 ## Use it
 
-1. Open Rhema → Settings → Extensions.
+1. Open Chancel → Settings → Extensions.
 2. Add `https://rhema-extensions.web.app` (or the full `/registry.json` URL).
-3. Install **Rhema Lyrics** and **Rhema Public Domain Bible**.
-4. Enable them. Content is downloaded once into Rhema's local SQLite cache;
+3. Install **Chancel Lyrics** and **Chancel Public Domain Bible**.
+4. Enable them. Content is downloaded once into Chancel's local SQLite cache;
    after that it works offline.
 
 ## What is in this repo
@@ -21,7 +24,7 @@ Content for the clean Rhema app. Rhema ships only a metadata-only song catalog
 - `public/` — copy of those files for Firebase Hosting.
 - `scripts/update_checksums.py` — regenerates checksums and `public/`.
 
-Rhema never reads the JSON at runtime after install. It downloads once and
+Chancel never reads the JSON at runtime after install. It downloads once and
 builds a local SQLite cache with FTS indexes.
 
 ## Add your own extension
@@ -35,7 +38,7 @@ builds a local SQLite cache with FTS indexes.
 4. Open a pull request.
 
 Package limits: 256 KB. Content limit: 64 MB. Suggested max 20,000 songs per
-extension. Full author guide: `docs/EXTENSIONS.md` in the main Rhema repo.
+extension. Full author guide: `docs/EXTENSIONS.md` in the main Chancel repo.
 
 ## Host your own copy
 
@@ -48,7 +51,7 @@ Everything is static files — no server code.
 4. Set your URL and regenerate everything:
 
    ```bash
-   export RHEMA_EXTENSIONS_BASE_URL="https://YOUR-PROJECT.web.app"
+   export CHANCEL_EXTENSIONS_BASE_URL="https://YOUR-PROJECT.web.app"
    python3 scripts/update_checksums.py
    ```
 
@@ -58,7 +61,7 @@ Everything is static files — no server code.
    firebase deploy --only hosting
    ```
 
-6. Share `https://YOUR-PROJECT.web.app` as the registry URL in Rhema.
+6. Share `https://YOUR-PROJECT.web.app` as the registry URL in Chancel.
 
 Changing content later: edit the file, bump `source.version`, run the script,
 deploy again. Users re-download once because the version changed.

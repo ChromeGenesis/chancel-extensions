@@ -1,9 +1,9 @@
 {
   "manifest": {
-    "id": "rhema-other-translations",
-    "name": "Rhema Other Translations",
+    "id": "chancel-other-translations",
+    "name": "Chancel Other Translations",
     "version": "1.0.0",
-    "author": "Rhema",
+    "author": "Chancel",
     "description": "NIV, NLT, AMP, NKJV, MSG and BSB translations",
     "capabilities": [
       "scripture_provider"

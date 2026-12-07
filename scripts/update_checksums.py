@@ -3,7 +3,7 @@
 
 Run this after editing any content file, then `firebase deploy --only hosting`.
 
-Set RHEMA_EXTENSIONS_BASE_URL to your own Hosting URL before running if you
+Set CHANCEL_EXTENSIONS_BASE_URL to your own Hosting URL before running if you
 deploy under a different Firebase project.
 """
 
@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = os.environ.get(
-    "RHEMA_EXTENSIONS_BASE_URL", "https://rhema-extensions.web.app"
+    "CHANCEL_EXTENSIONS_BASE_URL", "https://rhema-extensions.web.app"
 ).rstrip("/")
 PUBLIC = ROOT / "public"
 

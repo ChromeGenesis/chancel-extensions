@@ -1,9 +1,9 @@
 {
   "manifest": {
-    "id": "rhema-scripture",
-    "name": "Rhema Public Domain Bible",
+    "id": "chancel-scripture",
+    "name": "Chancel Public Domain Bible",
     "version": "1.0.0",
-    "author": "Rhema",
+    "author": "Chancel",
     "description": "Public-domain KJV and ASV translations",
     "capabilities": [
       "scripture_provider"

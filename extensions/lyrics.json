@@ -1,9 +1,9 @@
 {
   "manifest": {
-    "id": "rhema-lyrics",
-    "name": "Rhema Lyrics",
+    "id": "chancel-lyrics",
+    "name": "Chancel Lyrics",
     "version": "1.0.0",
-    "author": "Rhema",
+    "author": "Chancel",
     "description": "Lyrics for the bundled metadata-only song catalog",
     "capabilities": [
       "lyrics_provider"

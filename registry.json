@@ -2,12 +2,12 @@
   "entries": [
     {
       "url": "https://rhema-extensions.web.app/extensions/lyrics.json",
-      "sha256": "0c86b3b7289a1a85ba7dbc72e40c365cb21514fd3b284f757d0da66ef382bdc6",
+      "sha256": "a98b0aaa6434861789b9559b04aa123789905e2c8c0fbb507c73b9855b1bb992",
       "manifest": {
-        "id": "rhema-lyrics",
-        "name": "Rhema Lyrics",
+        "id": "chancel-lyrics",
+        "name": "Chancel Lyrics",
         "version": "1.0.0",
-        "author": "Rhema",
+        "author": "Chancel",
         "description": "Lyrics for the bundled metadata-only song catalog",
         "capabilities": [
           "lyrics_provider"
@@ -22,12 +22,12 @@
     },
     {
       "url": "https://rhema-extensions.web.app/extensions/scripture.json",
-      "sha256": "54a8209e1db37dbe362059f40f6266355b693516821018415de4b8ca8cc45df7",
+      "sha256": "9042aae55f8fce53c43027c74dc762941a5836e5ee2c5dfd11d57fdd4db64fec",
       "manifest": {
-        "id": "rhema-scripture",
-        "name": "Rhema Public Domain Bible",
+        "id": "chancel-scripture",
+        "name": "Chancel Public Domain Bible",
         "version": "1.0.0",
-        "author": "Rhema",
+        "author": "Chancel",
         "description": "Public-domain KJV and ASV translations",
         "capabilities": [
           "scripture_provider"
@@ -42,12 +42,12 @@
     },
     {
       "url": "https://rhema-extensions.web.app/extensions/translations-other.json",
-      "sha256": "3704962948936a0fb5869f28237008195cd8e7579baaf1201d85938cf81f541c",
+      "sha256": "926a69dfa06a1df40660f9be24e044319c8934bd52249bce6ec3bc9354a01673",
       "manifest": {
-        "id": "rhema-other-translations",
-        "name": "Rhema Other Translations",
+        "id": "chancel-other-translations",
+        "name": "Chancel Other Translations",
         "version": "1.0.0",
-        "author": "Rhema",
+        "author": "Chancel",
         "description": "NIV, NLT, AMP, NKJV, MSG and BSB translations",
         "capabilities": [
           "scripture_provider"
