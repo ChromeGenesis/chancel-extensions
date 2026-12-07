@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = os.environ.get(
-    "CHANCEL_EXTENSIONS_BASE_URL", "https://rhema-extensions.web.app"
+    "CHANCEL_EXTENSIONS_BASE_URL", "https://chancel-extensions.web.app"
 ).rstrip("/")
 PUBLIC = ROOT / "public"
 
