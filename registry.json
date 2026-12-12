@@ -2,11 +2,11 @@
   "entries": [
     {
       "url": "https://chancel-extensions.web.app/extensions/lyrics.json",
-      "sha256": "a61ca2e0d1c6b18cdd7527e848e3c612078531180ef24cf91160ce1450d39171",
+      "sha256": "0a928dd680d14d444244771468e52c95c1916ac0cb6889f64b2ae99fc520aefb",
       "manifest": {
         "id": "chancel-lyrics",
         "name": "Chancel Lyrics",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "author": "Chancel",
         "description": "Lyrics for the bundled metadata-only song catalog",
         "capabilities": [
