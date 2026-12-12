@@ -2,7 +2,7 @@
   "entries": [
     {
       "url": "https://chancel-extensions.web.app/extensions/lyrics.json",
-      "sha256": "ac3df41d05ab15a1f19659b128473ad4a94c4b7208f37f137becb9974b0dcb36",
+      "sha256": "a61ca2e0d1c6b18cdd7527e848e3c612078531180ef24cf91160ce1450d39171",
       "manifest": {
         "id": "chancel-lyrics",
         "name": "Chancel Lyrics",
