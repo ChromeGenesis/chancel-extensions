@@ -12313,7 +12313,7 @@
     {
       "title": "More Than a Song",
       "artist": "Dunsin Oyekan",
-      "text": "[Verse / Chorus]\nI have more than a song\nToday I brought myself\nI am the sacrifice\nI have more than a song\nToday I brought myself\nI am Your worship\n\n[Bridge]\nLord, receive this living sacrifice\nI am Your worship\nAccept this living sacrifice\nI am Your worship\n\n[Outro]\nNot just melodies, not just words\nI offer my life, receive my worship, Lord"
+      "text": "[Verse 1]\nI have more than a song\nToday, I brought myself\nI am the sacrifice\nI have more than a song\nToday, I brought myself\nI am Your worship\nI have more than a song\nToday, I brought myself\nI am the sacrifice\nI have more than a song\nToday, I brought myself\nI am Your worship\n\n[Chorus]\nLord, receive this living sacrifice\nI am Your worship\nAccept this living sacrifice\nI am Your worship\n\n[Verse 2]\nI have more than a song\nToday, I brought myself\nI am the sacrifice\nI have more than a song\nToday, I brought myself\nI am Your worship\nI have more than a song\nToday, I brought myself\nI am the sacrifice\nI have more than a song\nToday, I brought myself\nI am Your worship\n\n[Chorus]\nReceive this living sacrifice\nI am Your worship\nAccept this living sacrifice\nI am Your worship\n\n[Bridge]\nI am Your worship\nI am Your sacrifice\nI am Your worship\nI am Your sacrifice\nI am Your worship\nI am Your sacrifice\n\n[Refrain]\nLeave me at the altar with my Father\nLeave me at the altar with my Father\nLeave me at the altar with my Father\nLeave me at the altar with my Father"
     },
     {
       "title": "More Than Amazing",
@@ -25929,85 +25929,6 @@
             "Agam akpo ya",
             "Kpo ya",
             "Chukwu na eme mma"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "more-than-a-song-dunsin-oyekan",
-      "title": "More Than a Song",
-      "artist": "Dunsin Oyekan",
-      "key": "C",
-      "ccli": "",
-      "category": "Worship",
-      "sections": [
-        {
-          "name": "Verse 1",
-          "lines": [
-            "I have more than a song today",
-            "I brought myself",
-            "I am the sacrifice",
-            "I have more than a song today",
-            "I brought myself",
-            "I am Your worship",
-            "I have more than a song today",
-            "I brought myself",
-            "I am the sacrifice",
-            "I have more than a song today",
-            "I brought myself",
-            "I am Your worship"
-          ]
-        },
-        {
-          "name": "Chorus",
-          "lines": [
-            "Receive this living sacrifice",
-            "I am Your worship",
-            "Accept this living sacrifice",
-            "I am Your worship",
-            "Receive this living sacrifice",
-            "I am Your worship",
-            "Accept this living sacrifice",
-            "I am Your worship"
-          ]
-        },
-        {
-          "name": "Verse 2",
-          "lines": [
-            "I have more than a song today",
-            "I brought myself",
-            "I am the sacrifice",
-            "I have more than a song today",
-            "I brought myself",
-            "I am Your worship",
-            "I have more than a song today",
-            "I brought myself",
-            "I am the sacrifice",
-            "I have more than a song today",
-            "I brought myself",
-            "I am Your worship"
-          ]
-        },
-        {
-          "name": "Bridge",
-          "lines": [
-            "I am Your worship",
-            "I am Your sacrifice",
-            "I am Your worship",
-            "I am Your sacrifice",
-            "I am Your worship",
-            "I am Your sacrifice",
-            "I am Your worship",
-            "I am Your sacrifice"
-          ]
-        },
-        {
-          "name": "Outro",
-          "lines": [
-            "Leave me at the altar with my Father",
-            "Leave me at the altar with my Father",
-            "Leave me at the altar with my Father",
-            "Leave me at the altar with my Father"
           ]
         }
       ]
