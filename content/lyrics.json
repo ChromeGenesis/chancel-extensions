@@ -25832,6 +25832,60 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ina-eme-ka-mmadu-nile-tuo-gi-egwu-johndehkeyz",
+      "title": "Ina Eme Ka Mmadu Nile Tuo Gi Egwu",
+      "artist": "Johndehkeyz",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Mountains are made plain",
+            "Storms hear and obey",
+            "Ina eme so gi na eme",
+            "You change status any how",
+            "You break yoke of limitation",
+            "Ina eme ka mmadu nile tuo gi egwu",
+            "(You make every man tremble)"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Ina eme ka mmadu nile tuo gi egwu",
+            "(You make every man tremble)",
+            "Ina eme ka mmadu nile tuo gi egwu",
+            "(You make every man tremble)",
+            "You're the God who breaks impossibility",
+            "Ina eme ka mmadu nile tuo gi egwu",
+            "(You make every man tremble)"
+          ]
+        },
+        {
+          "name": "Refrain",
+          "lines": [
+            "Anyi na atu gi egwu",
+            "(We tremble before You)",
+            "Jesus ihe imere mu oh",
+            "(What You do for me)",
+            "Ka eji atu gi egwu",
+            "(Makes men tremble)"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "Impossibility breaker",
+            "Impossibility breaker",
+            "Impossibility breaker",
+            "Impossibility breaker"
+          ]
+        }
+      ]
     }
   ]
 }
