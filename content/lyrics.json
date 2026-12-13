@@ -26011,6 +26011,67 @@
           ]
         }
       ]
+    },
+    {
+      "id": "the-king-is-coming-nathaniel-bassey",
+      "title": "The King Is Coming",
+      "artist": "Nathaniel Bassey",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "The King is coming",
+            "In glory and in majesty",
+            "Every eye will see the King",
+            "The King is coming",
+            "In glory and in majesty",
+            "Every eye will see the King"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "The tomb is empty",
+            "He died for me and rose again",
+            "Every eye will see the King",
+            "The tomb is empty",
+            "He died for me and rose again",
+            "Every eye will see the King"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "Will you be ready?",
+            "In glory and in majesty",
+            "Every eye will see the King"
+          ]
+        },
+        {
+          "name": "Exhortation",
+          "lines": [
+            "This same Jesus, who was taken up from you into heaven",
+            "Will so come in like manner as you saw Him go",
+            "For they shall see the Son of Man",
+            "Coming in clouds of heaven",
+            "With power and great glory"
+          ]
+        },
+        {
+          "name": "Ending",
+          "lines": [
+            "The King is coming",
+            "In glory and in majesty",
+            "Every eye will see the King",
+            "The King is coming",
+            "In glory and in majesty",
+            "Every eye will see the King"
+          ]
+        }
+      ]
     }
   ]
 }
