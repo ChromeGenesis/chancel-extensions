@@ -25672,6 +25672,80 @@
           ]
         }
       ]
+    },
+    {
+      "id": "my-worship-phil-thompson",
+      "title": "My Worship",
+      "artist": "Phil Thompson",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse",
+          "lines": [
+            "You Lord, You are worthy",
+            "And no one can worship You for me",
+            "For all the things You've done for me",
+            "And no one can worship You for me"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Here's my worship",
+            "All of my worship",
+            "Receive my worship",
+            "All of my worship"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "You Lord, You are worthy",
+            "And no one can worship You for me",
+            "For all the things You've done for me",
+            "And no one can worship You for me"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Here's my worship",
+            "All of my worship",
+            "Receive my worship",
+            "All of my worship"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "And I will not be silent",
+            "I will always worship You",
+            "As long as I am breathing",
+            "I will always worship You",
+            "And I will not be silent",
+            "I will always worship You",
+            "As long as I am breathing",
+            "I will always worship You"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Here's my worship",
+            "All of my worship",
+            "Receive my worship",
+            "All of my worship"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "You Lord, You are worthy"
+          ]
+        }
+      ]
     }
   ]
 }
