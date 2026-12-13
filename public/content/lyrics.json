@@ -25746,6 +25746,92 @@
           ]
         }
       ]
+    },
+    {
+      "id": "winner-man-godwin-omighale",
+      "title": "Winner Man",
+      "artist": "Godwin Omighale",
+      "key": "C",
+      "ccli": "",
+      "category": "Praise",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "I will praise You Lord",
+            "For Your grace on my life",
+            "You have blessed me oh Father",
+            "Now I dance like a Winner Man",
+            "I will praise You Lord",
+            "For Your grace on my life",
+            "You have blessed me oh Father",
+            "Now I dance like a Winner Man"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "When you see me dance",
+            "I dance like a Winner Man",
+            "When you see me dance",
+            "I dance like a Winner Man",
+            "When you see me dance",
+            "I dance like a Winner Man",
+            "When you see me dance",
+            "I dance like a Winner Man"
+          ]
+        },
+        {
+          "name": "Tag",
+          "lines": [
+            "Oh oh oh Winner Man",
+            "Oh oh Winner Man",
+            "Oh oh oh Winner Man",
+            "Oh oh Winner Man"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "I will praise You Lord",
+            "For Your grace on my life",
+            "You have blessed me oh Father",
+            "Now I dance like a Winner Man",
+            "I will praise You Lord",
+            "For Your grace on my life",
+            "You have blessed me oh Father",
+            "Now I dance like a Winner Man"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "When you see me dance",
+            "I dance like a Winner Man",
+            "When you see me dance",
+            "I dance like a Winner Man"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "Akheko ofana nawe Yahweh",
+            "Akheko ofana nawe Yahweh",
+            "Akheko ofana nawe Yahweh",
+            "Akheko ofana nawe Yahweh"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "Odogwu Chineke mo",
+            "Odogwu Chineke meh",
+            "Odogwu Chineke mo",
+            "Odogwu Chineke meh",
+            "Luwe, Luwe, Luwe, Luwe"
+          ]
+        }
+      ]
     }
   ]
 }
