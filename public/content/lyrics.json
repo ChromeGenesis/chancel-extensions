@@ -25547,6 +25547,77 @@
           ]
         }
       ]
+    },
+    {
+      "id": "glorified-esther-oji-kaestrings",
+      "title": "Glorified",
+      "artist": "Esther Oji ft. Kaestrings",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse",
+          "lines": [
+            "In Your presence I've found a home",
+            "In Your presence I am not alone",
+            "I was made for You",
+            "My heart knows where to go",
+            "To behold and worship You alone",
+            "In Your presence I've found a home",
+            "In Your presence I am not alone",
+            "I was made for You",
+            "My heart knows where to go",
+            "To behold and worship You alone"
+          ]
+        },
+        {
+          "name": "Refrain",
+          "lines": [
+            "Anywhere Your name is glorified",
+            "That's where I wanna be",
+            "Anything that gives You glory",
+            "That's what I wanna do",
+            "Anywhere Your name is glorified",
+            "That's where I wanna be",
+            "Anything that gives You glory",
+            "That's what I wanna do"
+          ]
+        },
+        {
+          "name": "Call and Response",
+          "lines": [
+            "I won't let the rock cry out in my place x8",
+            "We give You glory x16"
+          ]
+        },
+        {
+          "name": "Refrain",
+          "lines": [
+            "Anywhere Your name is glorified",
+            "That's where I wanna be",
+            "Anything that gives You glory",
+            "That's what I wanna do"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "Your name is glorified",
+            "Yahweh is glorified",
+            "Yahweh is glorified"
+          ]
+        },
+        {
+          "name": "Refrain",
+          "lines": [
+            "Anywhere Your name is glorified",
+            "That's where I wanna be",
+            "Anything that gives You glory",
+            "That's what I wanna do"
+          ]
+        }
+      ]
     }
   ]
 }
