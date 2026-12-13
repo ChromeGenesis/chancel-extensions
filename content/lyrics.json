@@ -25911,6 +25911,27 @@
           ]
         }
       ]
+    },
+    {
+      "id": "agam-akpo-ya-traditional",
+      "title": "Agam Akpo Ya",
+      "artist": "Traditional",
+      "key": "C",
+      "ccli": "",
+      "category": "Praise",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "Agam akpo ya",
+            "Kpo ya",
+            "Chukwu na eme mma",
+            "Agam akpo ya",
+            "Kpo ya",
+            "Chukwu na eme mma"
+          ]
+        }
+      ]
     }
   ]
 }
