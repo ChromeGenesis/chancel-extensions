@@ -25618,6 +25618,60 @@
           ]
         }
       ]
+    },
+    {
+      "id": "open-the-eyes-of-my-heart-paul-baloche",
+      "title": "Open the Eyes of My Heart",
+      "artist": "Paul Baloche",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Open the eyes of my heart, Lord",
+            "Open the eyes of my heart",
+            "I want to see You",
+            "I want to see You",
+            "Open the eyes of my heart, Lord",
+            "Open the eyes of my heart",
+            "I want to see You",
+            "I want to see You"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "To see You high and lifted up",
+            "Shining in the light of Your glory",
+            "Pour out Your power and love",
+            "As we sing holy, holy, holy",
+            "To see You high and lifted up",
+            "Shining in the light of Your glory",
+            "Pour out Your power and love",
+            "As we sing holy, holy, holy"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Open the eyes of my heart, Lord",
+            "Open the eyes of my heart",
+            "I want to see You",
+            "I want to see You"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "To see You high and lifted up",
+            "Shining in the light of Your glory",
+            "Pour out Your power and love",
+            "As we sing holy, holy, holy"
+          ]
+        }
+      ]
     }
   ]
 }

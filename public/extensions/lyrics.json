@@ -2,7 +2,7 @@
   "manifest": {
     "id": "chancel-lyrics",
     "name": "Chancel Lyrics",
-    "version": "1.4.0",
+    "version": "1.5.0",
     "author": "Chancel",
     "description": "Lyrics for the bundled song catalog, plus Nigerian gospel songs missing from the bundle",
     "capabilities": [
@@ -19,7 +19,7 @@
   "source": {
     "kind": "url",
     "url": "https://chancel-extensions.web.app/content/lyrics.json",
-    "version": "6",
-    "checksum": "f0bbb9dcb53701bb8025f5584447a3fe4bbe987cace854d0bd6a61e3a7cc1807"
+    "version": "7",
+    "checksum": "8a4229d4a8c7f0d4482c4654b3362470fc202697922b551482ab8549e6999941"
   }
 }
