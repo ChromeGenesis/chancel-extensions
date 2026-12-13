@@ -25165,6 +25165,388 @@
           ]
         }
       ]
+    },
+    {
+      "id": "we-wish-you-a-merry-christmas-traditional",
+      "title": "We Wish You a Merry Christmas",
+      "artist": "Traditional",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "We wish you a merry Christmas",
+            "We wish you a merry Christmas",
+            "We wish you a merry Christmas",
+            "And a happy New Year"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Good tidings we bring to you and your kin",
+            "We wish you a merry Christmas",
+            "And a happy New Year"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Now bring us some figgy pudding",
+            "Now bring us some figgy pudding",
+            "Now bring us some figgy pudding",
+            "And a cup of good cheer"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "We won't go until we get some",
+            "We won't go until we get some",
+            "We won't go until we get some",
+            "So bring it out here"
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "We wish you a merry Christmas",
+            "We wish you a merry Christmas",
+            "We wish you a merry Christmas",
+            "And a happy New Year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joy-to-the-world-isaac-watts",
+      "title": "Joy to the World",
+      "artist": "Isaac Watts",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Joy to the world, the Lord is come",
+            "Let earth receive her King",
+            "Let every heart prepare Him room",
+            "And heaven and nature sing",
+            "And heaven and nature sing",
+            "And heaven, and heaven and nature sing"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Joy to the earth, the Savior reigns",
+            "Let men their songs employ",
+            "While fields and floods, rocks, hills and plains",
+            "Repeat the sounding joy",
+            "Repeat the sounding joy",
+            "Repeat, repeat the sounding joy"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "No more let sins and sorrows grow",
+            "Nor thorns infest the ground",
+            "He comes to make His blessings flow",
+            "Far as the curse is found",
+            "Far as the curse is found",
+            "Far as, far as the curse is found"
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "He rules the world with truth and grace",
+            "And makes the nations prove",
+            "The glories of His righteousness",
+            "And wonders of His love",
+            "And wonders of His love",
+            "And wonders, wonders of His love"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carry-go-jesu-christi-nigerian-praise-chorus",
+      "title": "Carry Go (Jesu Christi)",
+      "artist": "Nigerian Praise Chorus",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "Carry go, carry go, Jesu Christi carry go",
+            "Carry go, carry go, Jesu Christi carry go"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-steadfast-love-of-the-lord-edith-mcneill",
+      "title": "The Steadfast Love of the Lord",
+      "artist": "Edith McNeill",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "The steadfast love of the Lord never ceases",
+            "God's mercies never come to an end",
+            "They are new every morning, new every morning",
+            "Great is your faithfulness, O Lord",
+            "Great is your faithfulness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eze-abata-obata-obie-okwu-m-chinyere-udoma",
+      "title": "Eze Abata (Obata Obie Okwu M)",
+      "artist": "Chinyere Udoma",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Refrain",
+          "lines": [
+            "Obata obie okwu m",
+            "Obata obu wa agha",
+            "Obatara be nwanyi aga anu akwa nwa",
+            "Obata ihe adi mma",
+            "Oke chi na eme mma e",
+            "Akpolie Chukwu ebube, ihe ebube eme"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Ah eh, eze abata eh",
+            "Ah eh, eze abata eh",
+            "Obatara na ndum ihe ebube eme",
+            "Okechi abata ogbor",
+            "Akpolie Chukwu ebube, ihe ebube eme"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Obata ebe enwere nsogbu ezigbo udo ga adigodu",
+            "Obata ezinulo nwanne amara nwanne ya",
+            "Di na nwunye mee ya di, Love aburu nwatiti",
+            "Akpolie Chukwu ebube, ihe ebube eme"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "Ozute onye nor na oria oria ahu ala (Kpam! Kpam! Kpam!)",
+            "Obata ezinulo nwanne amara nwanne ya o",
+            "Di na nwunye mee ya di, Love aburu nwatiti",
+            "Akpolie Chukwu ebube, ihe ebube eme"
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "Atuoro amara ya amara nu o",
+            "Atuoro ofeke ofenye isi na ohia",
+            "Ndi na amaghi Jesus amaghi kwanu uto ndu o",
+            "Onweghi Jesus, onweghi kwanu enjoyment",
+            "Gi onye juru Jesus ebere gi na eme m",
+            "In fact, ebere gi na eme m",
+            "Ebere gi na emesi mu ike"
+          ]
+        },
+        {
+          "name": "Verse 5",
+          "lines": [
+            "Eze abata o!",
+            "Oke mmuo bata ogbor ya edozie onodu m",
+            "Odogwu 'bata ogbor ya eburu mka mu a",
+            "Okechi abata ogbor",
+            "Akpolie Chukwu ebube, ihe ebube eme"
+          ]
+        },
+        {
+          "name": "Verse 6",
+          "lines": [
+            "Tuo nu ya utu gbara igwe",
+            "Utu gbar'igwe, oke akum bgawara ugbor",
+            "Mmiri riri enyi",
+            "Chi Ebube nnor",
+            "Ogada gidigidi gidigidi gi ka anyi gi aba mba",
+            "Okechi abata ogbor",
+            "Akpolie Chukwu ebube, ihe ebube eme"
+          ]
+        },
+        {
+          "name": "Verse 7",
+          "lines": [
+            "Utu gbar'igwe, oke akum bgawara ugbor",
+            "Mmiri riri enyi",
+            "Chi Ebube nnor",
+            "Ogada gidigidi gidigidi gi ka anyi gi aba mba",
+            "Okechi abata ogbor",
+            "Akpolie Chukwu ebube, ihe ebube eme"
+          ]
+        },
+        {
+          "name": "Verse 8",
+          "lines": [
+            "Okwa agbanwe dike izu, agba ya mgba abuo",
+            "Oke mmonwu bata ogbor ya eme ka osi eme oh",
+            "Eze ana awara ilo, olum ekene ah eh"
+          ]
+        },
+        {
+          "name": "Verse 9",
+          "lines": [
+            "Eze anawara ilo, epkupurum gi okpu, o",
+            "Oji mmiri enye nwa nafo dike na dimkpa na Agha",
+            "Oke mmuo, oke chi",
+            "Ozowara enyi zogbuo agu",
+            "Otigburu dibia na iru alusi ya",
+            "Oke chi na eri oke aja bilie",
+            "Oghuru mmanya jide onweya aka na eze m abata",
+            "Akpolie Chukwu ebube, ihe ebube eme"
+          ]
+        },
+        {
+          "name": "Ending",
+          "lines": [
+            "Okwa akpolie Chukwu ebube, ihe ebube eme",
+            "Akpolie Chukwu ebube, ihe ebube eme"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kpo-ya-ebube-dike-nigerian-praise-chorus",
+      "title": "Kpo Ya Ebube Dike",
+      "artist": "Nigerian Praise Chorus",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "Kpo ya Ebube dike",
+            "Ebube dike",
+            "Kpo ya Omoukachi",
+            "Omoukachi",
+            "Kpo ya Ebube dike",
+            "Ebube dike"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eligwe-ka-mma-nigerian-praise-chorus",
+      "title": "Eligwe Ka Mma",
+      "artist": "Nigerian Praise Chorus",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "Ole, igwe",
+            "Ole, igwe",
+            "Chineke'm o",
+            "Mere'm amara",
+            "Ole be ka mma",
+            "Eligwe ka mma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turn-to-me-and-be-saved-graham-kendrick",
+      "title": "Turn to Me and Be Saved",
+      "artist": "Graham Kendrick",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Turn to me and be saved all you nations",
+            "Turn to me and be saved all you nations",
+            "For I am God and there is no other",
+            "For I am God and there is no other"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Turn to him and be saved all you people",
+            "Turn to him and be saved all you people",
+            "For he is God and there is no other",
+            "For he is God and there is no other"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "For you are God and there is no other",
+            "For you are God and there is no other"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "angels-are-singing-nigerian-praise-chorus",
+      "title": "Angels Are Singing",
+      "artist": "Nigerian Praise Chorus",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "Angels are singing",
+            "You are worthy O Lord",
+            "They are singing now",
+            "You are worthy O Lord"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "there-is-none-holy-as-the-lord-traditional",
+      "title": "There Is None Holy as the Lord",
+      "artist": "Traditional",
+      "key": "C",
+      "ccli": "",
+      "category": "Custom",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "There is none holy as the Lord",
+            "There is none beside Thee",
+            "Neither is there any rock like our God",
+            "There is none holy as the Lord"
+          ]
+        }
+      ]
     }
   ]
 }
