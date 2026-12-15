@@ -33690,6 +33690,79 @@
           ]
         }
       ]
+    },
+    {
+      "id": "hosanna-praise-is-rising-paul-baloche",
+      "title": "Hosanna (Praise Is Rising)",
+      "artist": "Paul Baloche",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Praise is rising eyes are turning to You",
+            "We turn to You",
+            "Hope is rising hearts are yearning for You",
+            "We long for You"
+          ]
+        },
+        {
+          "name": "Pre-Chorus 1",
+          "lines": [
+            "'Cause when we see You we find strength",
+            "To face the day",
+            "In Your presence all our fears are washed away washed away"
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "Hosanna hosanna",
+            "You are the God who saves us worthy of all our praises",
+            "Hosanna, hosanna",
+            "Come have Your way among us we welcome You here Lord Jesus"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Hear the sound of hearts returning to You, we turn to You",
+            "In Your Kingdom broken lives are made new, You make us new"
+          ]
+        },
+        {
+          "name": "Pre-Chorus 2",
+          "lines": [
+            "'Cause when we see You we find strength to face the day",
+            "In Your presence all our fears, are washed away washed away"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Hosanna hosanna",
+            "You are the God who saves us worthy of all our praises",
+            "Hosanna, hosanna",
+            "Come have Your way among us we welcome You here Lord Jesus",
+            "We welcome You yeah yeah"
+          ]
+        },
+        {
+          "name": "Pre-Chorus 3",
+          "lines": [
+            "When we see You we find strength to face the day",
+            "In Your presence all Your fears are washed away"
+          ]
+        },
+        {
+          "name": "Tag",
+          "lines": [
+            "Hosanna hosanna"
+          ]
+        }
+      ]
     }
   ]
 }
