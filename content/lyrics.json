@@ -33763,6 +33763,90 @@
           ]
         }
       ]
+    },
+    {
+      "id": "omemma-chandler-moore",
+      "title": "Omemma",
+      "artist": "Chandler Moore",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Bridge",
+          "lines": [
+            "Omemma",
+            "Always on time",
+            "You can't do no wrong",
+            "Omemma",
+            "Leave the ninety-nine, always for the one"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "I know He loves me, I know He cares",
+            "Whenever I call, He always is right there",
+            "In times of trouble, He is my help",
+            "Yeah, I know no fear",
+            "I know He'll be right there"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Ay, He really does what He says He will do",
+            "My God really moves, oh",
+            "Ay, why would I doubt when He always comes through?",
+            "My God really moves, oh"
+          ]
+        },
+        {
+          "name": "Post-Chorus",
+          "lines": [
+            "He really, really moves, oh",
+            "He really comes through for me, oh"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "I know He loves me, I know He cares",
+            "Whenever I call, He always is right there",
+            "When I'm in trouble, He is my help",
+            "Yeah, I know no fear",
+            "I know He'll be right there"
+          ]
+        },
+        {
+          "name": "Bridge 2",
+          "lines": [
+            "Omemma",
+            "You're always on time",
+            "You can't do no wrong",
+            "Omemma",
+            "You leave the ninety-nine, always for the one"
+          ]
+        },
+        {
+          "name": "Vamp",
+          "lines": [
+            "So glad You leave the ninety-nine",
+            "Always for the one",
+            "I remember when You came and saved me",
+            "I'm glad You leave the ninety-nine",
+            "Always for the one"
+          ]
+        },
+        {
+          "name": "Tag",
+          "lines": [
+            "Whatever it takes, whatever it takes",
+            "Whatever it takes, whatever it takes",
+            "Whatever it takes, whatever it takes"
+          ]
+        }
+      ]
     }
   ]
 }
