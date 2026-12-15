@@ -26100,6 +26100,1626 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Breathe",
+      "artist": "Michael W. Smith",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "This is the air I breathe",
+            "This is the air I breathe",
+            "Your Holy presence",
+            "Living in me"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "This is my daily bread",
+            "This is my daily bread",
+            "Your very word",
+            "Spoken to me"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "And I, I'm desperate for You",
+            "And I, I'm lost without You"
+          ]
+        }
+      ],
+      "id": "breathe-michael-w-smith",
+      "ccli": ""
+    },
+    {
+      "title": "Agnus Dei",
+      "artist": "Michael W. Smith",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Alleluia, Alleluia",
+            "For the Lord God Almighty reigns",
+            "Alleluia, Alleluia",
+            "For the Lord God Almighty reigns",
+            "Alleluia"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Holy, holy",
+            "Are You Lord God Almighty",
+            "Worthy is the Lamb",
+            "Worthy is the Lamb"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "You are holy, holy",
+            "Are You Lord God Almighty",
+            "Worthy is the Lamb",
+            "Worthy is the Lamb",
+            "Amen"
+          ]
+        }
+      ],
+      "id": "agnus-dei-michael-w-smith",
+      "ccli": ""
+    },
+    {
+      "title": "Shout To The Lord",
+      "artist": "Darlene Zschech",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "My Jesus, my Savior",
+            "Lord, there is none like You",
+            "All of my days I want to praise",
+            "The wonders of Your mighty love"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "My comfort, my shelter",
+            "Tower of refuge and strength",
+            "Let every breath, all that I am",
+            "Never cease to worship You"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Shout to the Lord, all the earth, let us sing",
+            "Power and majesty, praise to the King",
+            "Mountains bow down and the seas will roar",
+            "At the sound of Your name",
+            "I sing for joy at the work of Your hands",
+            "Forever I'll love You, forever I'll stand",
+            "Nothing compares to the promise I have in You"
+          ]
+        }
+      ],
+      "id": "shout-to-the-lord-darlene-zschech",
+      "ccli": ""
+    },
+    {
+      "title": "How Deep The Father's Love For Us",
+      "artist": "Stuart Townend",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "How deep the Father's love for us",
+            "How vast beyond all measure",
+            "That He should give His only Son",
+            "To make a wretch His treasure",
+            "How great the pain of searing loss",
+            "The Father turns His face away",
+            "As wounds which mar the Chosen One",
+            "Bring many sons to glory"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Behold the man upon a cross",
+            "My sin upon His shoulders",
+            "Ashamed, I hear my mocking voice",
+            "Call out among the scoffers",
+            "It was my sin that held Him there",
+            "Until it was accomplished",
+            "His dying breath has brought me life",
+            "I know that it is finished"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "I will not boast in anything",
+            "No gifts, no power, no wisdom",
+            "But I will boast in Jesus Christ",
+            "His death and resurrection",
+            "Why should I gain from His reward?",
+            "I cannot give an answer",
+            "But this I know with all my heart",
+            "His wounds have paid my ransom"
+          ]
+        }
+      ],
+      "id": "how-deep-the-father-s-love-for-us-stuart-townend",
+      "ccli": ""
+    },
+    {
+      "title": "Because He Lives",
+      "artist": "Bill & Gloria Gaither",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "God sent His Son, they called Him Jesus",
+            "He came to love, heal and forgive",
+            "He lived and died to buy my pardon",
+            "An empty grave is there to prove my Savior lives"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Because He lives, I can face tomorrow",
+            "Because He lives, all fear is gone",
+            "Because I know He holds the future",
+            "And life is worth the living just because He lives"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "How sweet to hold a newborn baby",
+            "And feel the pride and joy he brings",
+            "But greater still the calm assurance",
+            "This child can face uncertain days because He lives"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "And then one day I'll cross the river",
+            "I'll fight life's final war with pain",
+            "And then as death gives way to victory",
+            "I'll see the lights of glory and I'll know He lives"
+          ]
+        }
+      ],
+      "id": "because-he-lives-bill-gloria-gaither",
+      "ccli": ""
+    },
+    {
+      "title": "Victory In Jesus",
+      "artist": "Eugene M. Bartlett",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "I heard an old, old story",
+            "How a Savior came from glory",
+            "How He gave His life on Calvary",
+            "To save a wretch like me",
+            "I heard about His groaning",
+            "Of His precious blood's atoning",
+            "Then I repented of my sins",
+            "And won the victory"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "O victory in Jesus, my Savior forever",
+            "He sought me and bought me with His redeeming blood",
+            "He loved me ere I knew Him, and all my love is due Him",
+            "He plunged me to victory beneath the cleansing flood"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "I heard about His healing",
+            "Of His cleansing power revealing",
+            "How He made the lame to walk again",
+            "And caused the blind to see",
+            "And then I cried, dear Jesus",
+            "Come and heal my broken spirit",
+            "And somehow Jesus came and brought",
+            "To me the victory"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "I heard about a mansion",
+            "He has built for me in glory",
+            "And I heard about the streets of gold",
+            "Beyond the crystal sea",
+            "About the angels singing",
+            "And the old redemption story",
+            "And some sweet day I'll sing up there",
+            "The song of victory"
+          ]
+        }
+      ],
+      "id": "victory-in-jesus-eugene-m-bartlett",
+      "ccli": ""
+    },
+    {
+      "title": "I'll Fly Away",
+      "artist": "Albert E. Brumley",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Some glad morning when this life is o'er",
+            "I'll fly away",
+            "To a home on God's celestial shore",
+            "I'll fly away"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "I'll fly away, O glory, I'll fly away",
+            "When I die, hallelujah, by and by",
+            "I'll fly away"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "When the shadows of this life have grown",
+            "I'll fly away",
+            "Like a bird from prison bars has flown",
+            "I'll fly away"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "Just a few more weary days and then",
+            "I'll fly away",
+            "To a land where joys shall never end",
+            "I'll fly away"
+          ]
+        }
+      ],
+      "id": "i-ll-fly-away-albert-e-brumley",
+      "ccli": ""
+    },
+    {
+      "title": "God Of Wonders",
+      "artist": "Third Day",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Lord of all creation",
+            "Of water, earth and sky",
+            "The heavens are Your tabernacle",
+            "Glory to the Lord on high"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "God of wonders beyond our galaxy",
+            "You are holy, holy",
+            "The universe declares Your majesty",
+            "You are holy, holy",
+            "Lord of heaven and earth",
+            "Lord of heaven and earth"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Early in the morning",
+            "I will celebrate the light",
+            "When I stumble in the darkness",
+            "I will call Your name by night"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "Hallelujah",
+            "To the Lord of heaven and earth",
+            "Hallelujah",
+            "To the Lord of heaven and earth",
+            "Hallelujah",
+            "To the Lord of heaven and earth"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "God of wonders beyond our galaxy",
+            "You are holy, holy",
+            "The universe declares Your majesty",
+            "You are holy, holy",
+            "Precious Lord, reveal Your heart to me",
+            "Father, hold me, hold me",
+            "The universe declares Your majesty",
+            "You are holy, holy",
+            "God of wonders beyond our galaxy",
+            "You are holy, holy",
+            "The universe declares Your majesty",
+            "You are holy, holy",
+            "You are holy, holy"
+          ]
+        }
+      ],
+      "id": "god-of-wonders-third-day",
+      "ccli": ""
+    },
+    {
+      "title": "Give Us Clean Hands",
+      "artist": "Charlie Hall",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse",
+          "lines": [
+            "We bow our hearts, we bend our knees",
+            "O Spirit, come and make us humble",
+            "We turn our eyes from evil things",
+            "O Lord, we cast down our idols"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Give us clean hands, give us pure hearts",
+            "Let us not lift our souls to another",
+            "Give us clean hands, give us pure hearts",
+            "Let us not lift our souls to another"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "O God, let us be a generation that seeks",
+            "That seeks Your face, O God of Jacob",
+            "O God, let us be a generation that seeks",
+            "That seeks Your face, O God of Jacob"
+          ]
+        }
+      ],
+      "id": "give-us-clean-hands-charlie-hall",
+      "ccli": ""
+    },
+    {
+      "title": "Better Is One Day",
+      "artist": "Matt Redman",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "How lovely is Your dwelling place, O Lord Almighty",
+            "For my soul longs and even faints for You",
+            "For here my heart is satisfied within Your presence",
+            "I sing beneath the shadow of Your wings"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Better is one day in Your courts, better is one day in Your house",
+            "Better is one day in Your courts than thousands elsewhere",
+            "Better is one day in Your courts, better is one day in Your house",
+            "Better is one day in Your courts than thousands elsewhere"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "One thing I ask and I would seek, to see Your beauty",
+            "To find You in the place Your glory dwells"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "My heart and flesh cry out for You, the living God",
+            "Your Spirit's water to my soul",
+            "I've tasted and I've seen, come once again to me",
+            "I will draw near to You, I will draw near to You"
+          ]
+        }
+      ],
+      "id": "better-is-one-day-matt-redman",
+      "ccli": ""
+    },
+    {
+      "title": "From The Inside Out",
+      "artist": "Hillsong United",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "A thousand times I've failed",
+            "Still Your mercy remains",
+            "And should I stumble again",
+            "I'm caught in Your grace",
+            "Everlasting, Your light will shine when all else fades",
+            "Never ending, Your glory goes beyond all fame"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Your will above all else",
+            "My purpose remains",
+            "The art of losing myself",
+            "In bringing You praise",
+            "Everlasting, Your light will shine when all else fades",
+            "Never ending, Your glory goes beyond all fame"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "In my heart and my soul",
+            "Lord, I give You control",
+            "Consume me from the inside out, Lord",
+            "Let justice and praise",
+            "Become my embrace",
+            "To love You from the inside out"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Everlasting, Your light will shine when all else fades",
+            "Never ending, Your glory goes beyond all fame",
+            "And the cry of my heart",
+            "Is to bring You praise",
+            "From the inside out, Lord, my soul cries out"
+          ]
+        }
+      ],
+      "id": "from-the-inside-out-hillsong-united",
+      "ccli": ""
+    },
+    {
+      "title": "Desert Song",
+      "artist": "Hillsong Worship",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "This is my prayer in the desert",
+            "When all that's within me feels dry",
+            "This is my prayer in my hunger and need",
+            "My God is the God who provides"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "This is my prayer in the fire",
+            "In weakness or trial or pain",
+            "There is a faith proved",
+            "Of more worth than gold",
+            "So refine me Lord through the flame"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "I will bring praise",
+            "I will bring praise",
+            "No weapon formed against me shall remain",
+            "I will rejoice",
+            "I will declare",
+            "God is my victory and He is here"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "This is my prayer in the battle",
+            "When triumph is still on its way",
+            "I am a conqueror and co-heir with Christ",
+            "So firm on His promise I'll stand"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "All of my life",
+            "In every season",
+            "You are still God",
+            "I have a reason to sing",
+            "I have a reason to worship"
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "This is my prayer in the harvest",
+            "When favour and providence flow",
+            "I know I'm filled to be emptied again",
+            "The seed I've received I will sow"
+          ]
+        }
+      ],
+      "id": "desert-song-hillsong-worship",
+      "ccli": ""
+    },
+    {
+      "title": "I Could Sing Of Your Love Forever",
+      "artist": "Delirious?",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse",
+          "lines": [
+            "Over the mountains and the sea",
+            "Your river runs with love for me",
+            "And I will open up my heart",
+            "And let the Healer set me free",
+            "I'm happy to be in the truth",
+            "And I will daily lift my hands",
+            "For I will always sing of when Your love came down"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "I could sing of Your love forever",
+            "I could sing of Your love forever",
+            "I could sing of Your love forever",
+            "I could sing of Your love forever"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "Oh I feel like dancing",
+            "It's foolishness I know",
+            "But when the world has seen the light",
+            "They will dance with joy like we're dancing now"
+          ]
+        }
+      ],
+      "id": "i-could-sing-of-your-love-forever-delirious",
+      "ccli": ""
+    },
+    {
+      "title": "He Is Exalted",
+      "artist": "Twila Paris",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse",
+          "lines": [
+            "He is exalted, the King is exalted on high",
+            "I will praise Him",
+            "He is exalted, forever exalted",
+            "And I will praise His name"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "He is the Lord",
+            "Forever His truth shall reign",
+            "Heaven and earth rejoice in His holy name",
+            "He is exalted, the King is exalted on high"
+          ]
+        }
+      ],
+      "id": "he-is-exalted-twila-paris",
+      "ccli": ""
+    },
+    {
+      "title": "You Are My All In All",
+      "artist": "Dennis Jernigan",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "You are my strength when I am weak",
+            "You are the treasure that I seek",
+            "You are my all in all",
+            "Seeking You as a precious jewel",
+            "Lord, to give up I'd be a fool",
+            "You are my all in all"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Jesus, Lamb of God",
+            "Worthy is Your name",
+            "Jesus, Lamb of God",
+            "Worthy is Your name"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Taking my sin, my cross, my shame",
+            "Rising again I bless Your name",
+            "You are my all in all",
+            "When I fall down You pick me up",
+            "When I am dry You fill my cup",
+            "You are my all in all"
+          ]
+        }
+      ],
+      "id": "you-are-my-all-in-all-dennis-jernigan",
+      "ccli": ""
+    },
+    {
+      "title": "God Of This City",
+      "artist": "Chris Tomlin",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse",
+          "lines": [
+            "You're the God of this city",
+            "You're the King of these people",
+            "You're the Lord of this nation",
+            "You are",
+            "You're the light in this darkness",
+            "You're the hope to the hopeless",
+            "You're the peace to the restless",
+            "You are"
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            "There is no one like our God",
+            "There is no one like our God"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Greater things have yet to come",
+            "And greater things are still to be done in this city",
+            "Greater things have yet to come",
+            "And greater things are still to be done in this city"
+          ]
+        }
+      ],
+      "id": "god-of-this-city-chris-tomlin",
+      "ccli": ""
+    },
+    {
+      "title": "O Praise Him",
+      "artist": "David Crowder Band",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Turn your ear to heaven and hear the noise inside",
+            "The sound of angel's awe, the sound of angel's songs",
+            "And all this for a King, we could join and sing",
+            "All to Christ the King"
+          ]
+        },
+        {
+          "name": "Pre-Chorus",
+          "lines": [
+            "How constant, how divine, this song of ours will rise",
+            "O how constant, how divine, this love of ours will rise, will rise"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "O praise Him, O praise Him",
+            "He is holy, He is holy, yeah"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Turn your gaze to heaven and raise a joyous noise",
+            "The sound of salvation comes, the sound of rescued ones",
+            "And all this for a King, angels join to sing",
+            "All for Christ the King"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "O la la la la la la",
+            "O la la la la la la",
+            "O la la la la la la",
+            "La la la la"
+          ]
+        },
+        {
+          "name": "Pre-Chorus 2",
+          "lines": [
+            "How infinite and sweet, this love so rescuing",
+            "O how infinitely sweet, this great love that has redeemed",
+            "As one we sing"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Alleluia, alleluia",
+            "He is holy, He is holy, yeah"
+          ]
+        }
+      ],
+      "id": "o-praise-him-david-crowder-band",
+      "ccli": ""
+    },
+    {
+      "title": "Your Great Name",
+      "artist": "Natalie Grant",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Lost are saved, find their way at the sound of Your great name",
+            "All condemned, feel no shame at the sound of Your great name"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Every fear has no place at the sound of Your great name",
+            "The enemy he has to leave at the sound of Your great name"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Jesus, worthy is the Lamb",
+            "That was slain for us, the Son of God and man",
+            "You are high and lifted up",
+            "And all the world will praise Your great name"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "All the weak find their strength at the sound of Your great name",
+            "Hungry souls receive grace at the sound of Your great name"
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "The fatherless find their rest at the sound of Your great name",
+            "The sick are healed, the dead are raised at the sound of Your great name"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "Redeemer, my Healer, Lord Almighty",
+            "My Savior, Defender, You are my King",
+            "Redeemer, my Healer, Lord Almighty",
+            "My Savior, Defender, You are my King"
+          ]
+        }
+      ],
+      "id": "your-great-name-natalie-grant",
+      "ccli": ""
+    },
+    {
+      "title": "How He Loves",
+      "artist": "John Mark McMillan",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "He is jealous for me",
+            "Love's like a hurricane, I am a tree",
+            "Bending beneath the weight of His wind and mercy",
+            "When all of a sudden",
+            "I am unaware of these afflictions eclipsed by glory",
+            "And I realize just how beautiful You are",
+            "And how great Your affections are for me"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "And oh, how He loves us, oh",
+            "Oh, how He loves us",
+            "How He loves us, oh"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "And we are His portion and He is our prize",
+            "Drawn to redemption by the grace in His eyes",
+            "If His grace is an ocean, we're all sinking",
+            "So Heaven meets earth like a sloppy wet kiss",
+            "And my heart turns violently inside of my chest",
+            "I don't have time to maintain these regrets",
+            "When I think about the way"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "That He loves us",
+            "Oh, how He loves us",
+            "Oh, how He loves us",
+            "Oh, how He loves"
+          ]
+        }
+      ],
+      "id": "how-he-loves-john-mark-mcmillan",
+      "ccli": ""
+    },
+    {
+      "title": "Amazing Grace (My Chains Are Gone)",
+      "artist": "Chris Tomlin",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Amazing grace, how sweet the sound",
+            "That saved a wretch like me",
+            "I once was lost, but now I am found",
+            "Was blind, but now I see"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "'Twas grace that taught my heart to fear",
+            "And grace my fears relieved",
+            "How precious did that grace appear",
+            "The hour I first believed"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "My chains are gone, I've been set free",
+            "My God, my Savior has ransomed me",
+            "And like a flood His mercy reigns",
+            "Unending love, amazing grace"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "The Lord has promised good to me",
+            "His word my hope secures",
+            "He will my shield and portion be",
+            "As long as life endures"
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "The earth shall soon dissolve like snow",
+            "The sun forbear to shine",
+            "But God, who called me here below",
+            "Will be forever mine",
+            "Will be forever mine",
+            "You are forever mine"
+          ]
+        }
+      ],
+      "id": "amazing-grace-my-chains-are-gone-chris-tomlin",
+      "ccli": ""
+    },
+    {
+      "title": "King Of Kings",
+      "artist": "Hillsong Worship",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "In the darkness we were waiting",
+            "Without hope, without light",
+            "'Til from heaven You came running",
+            "There was mercy in Your eyes",
+            "To fulfill the law and prophets",
+            "To a virgin came the Word",
+            "From a throne of endless glory",
+            "To a cradle in the dirt"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Praise the Father, praise the Son",
+            "Praise the Spirit, three in one",
+            "God of glory, majesty",
+            "Praise forever to the King of Kings"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "To reveal the kingdom coming",
+            "And to reconcile the lost",
+            "To redeem the whole creation",
+            "You did not despise the cross",
+            "For even in Your suffering",
+            "You saw to the other side",
+            "Knowing this was our salvation",
+            "Jesus for our sake You died"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "And the morning that You rose",
+            "All of heaven held its breath",
+            "'Til that stone was moved for good",
+            "For the Lamb had conquered death",
+            "And the dead rose from their tombs",
+            "And the angels stood in awe",
+            "For the souls of all who'd come",
+            "To the Father are restored"
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "And the Church of Christ was born",
+            "Then the Spirit lit the flame",
+            "Now this gospel truth of old",
+            "Shall not kneel, shall not faint",
+            "By His blood and in His name",
+            "In His freedom I am free",
+            "For the love of Jesus Christ",
+            "Who has resurrected me"
+          ]
+        },
+        {
+          "name": "Tag",
+          "lines": [
+            "Praise forever to the King of Kings"
+          ]
+        }
+      ],
+      "id": "king-of-kings-hillsong-worship",
+      "ccli": ""
+    },
+    {
+      "title": "The Blessing",
+      "artist": "Kari Jobe & Cody Carnes",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse",
+          "lines": [
+            "The Lord bless you and keep you",
+            "Make His face shine upon you and be gracious to you",
+            "The Lord turn His face toward you",
+            "And give you peace"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Amen, amen, amen",
+            "Amen, amen, amen"
+          ]
+        },
+        {
+          "name": "Bridge 1",
+          "lines": [
+            "May His favor be upon you and a thousand generations",
+            "And your family and your children and their children and their children",
+            "May His favor be upon you and a thousand generations",
+            "And your family and your children and their children and their children"
+          ]
+        },
+        {
+          "name": "Bridge 2",
+          "lines": [
+            "May His presence go before you and behind you and beside you",
+            "All around you and within you, He is with you, He is with you",
+            "May His presence go before you and behind you and beside you",
+            "All around you and within you, He is with you, He is with you"
+          ]
+        },
+        {
+          "name": "Bridge 3",
+          "lines": [
+            "In the morning, in the evening, in your coming and your going",
+            "In your weeping and rejoicing, He is for you, He is for you",
+            "In the morning, in the evening, in your coming and your going",
+            "In your weeping and rejoicing, He is for you, He is for you"
+          ]
+        },
+        {
+          "name": "Bridge 4",
+          "lines": [
+            "He is for you, He is for you",
+            "He is for you, He is for you",
+            "He is for you, He is for you",
+            "He is for you, He is for you"
+          ]
+        }
+      ],
+      "id": "the-blessing-kari-jobe-cody-carnes",
+      "ccli": ""
+    },
+    {
+      "title": "His Mercy Is More",
+      "artist": "Matt Boswell & Matt Papa",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "Praise the Lord, His mercy is more",
+            "Stronger than darkness, new every morn",
+            "Our sins, they are many, His mercy is more"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "What love could remember, no wrongs we have done",
+            "Omniscient, all-knowing, He counts not their sum",
+            "Thrown into a sea without bottom or shore",
+            "Our sins, they are many, His mercy is more"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "What patience would wait as we constantly roam",
+            "What Father, so tender, is calling us home",
+            "He welcomes the weakest, the vilest, the poor",
+            "Our sins, they are many, His mercy is more"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "What riches of kindness He lavished on us",
+            "His blood was the payment, His life was the cost",
+            "We stood 'neath a debt we could never afford",
+            "Our sins, they are many, His mercy is more"
+          ]
+        }
+      ],
+      "id": "his-mercy-is-more-matt-boswell-matt-papa",
+      "ccli": ""
+    },
+    {
+      "title": "Only A Holy God",
+      "artist": "CityAlight",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Who else commands all the hosts of heaven",
+            "Who else could make every king bow down",
+            "Who else could whisper and darkness trembles",
+            "Only a Holy God"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "What other beauty demands such praises",
+            "What other splendour outshines the sun",
+            "What other majesty rules with justice",
+            "Only a Holy God"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Come and behold Him, the One and the Only",
+            "Cry out, sing holy, forever a Holy God",
+            "Come and worship the Holy God"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "What other glory consumes like fire",
+            "What other power can raise the dead",
+            "What other name remains undefeated",
+            "Only a Holy God"
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "Who else could rescue me from my failing",
+            "Who else would offer His only Son",
+            "Who else invites me to call Him Father",
+            "Only a Holy God, only my Holy God"
+          ]
+        }
+      ],
+      "id": "only-a-holy-god-cityalight",
+      "ccli": ""
+    },
+    {
+      "title": "Yet Not I But Through Christ In Me",
+      "artist": "CityAlight",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "What gift of grace is Jesus my redeemer",
+            "There is no more for heaven now to give",
+            "He is my joy, my righteousness and freedom",
+            "My steadfast love, my deep and boundless peace"
+          ]
+        },
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "To this I hold, my hope is only Jesus",
+            "For my life is wholly bound to His",
+            "Oh how strange and divine, I can sing, all is mine",
+            "Yet not I, but through Christ in me"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "The night is dark, but I am not forsaken",
+            "For by my side, the Saviour He will stay",
+            "I labour on in weakness and rejoicing",
+            "For in my need, His power is displayed"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "To this I hold, my Shepherd will defend me",
+            "Through the deepest valley He will lead",
+            "Oh the night has been won, and I shall overcome",
+            "Yet not I, but through Christ in me"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "No fate I dread, I know I am forgiven",
+            "The future sure, the price it has been paid",
+            "For Jesus bled and suffered for my pardon",
+            "And He was raised to overthrow the grave"
+          ]
+        },
+        {
+          "name": "Chorus 3",
+          "lines": [
+            "To this I hold, my sin has been defeated",
+            "Jesus now and ever is my plea",
+            "Oh the chains are released, I can sing, I am free",
+            "Yet not I, but through Christ in me"
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "With every breath I long to follow Jesus",
+            "For He has said that He will bring me home",
+            "And day by day I know He will renew me",
+            "Until I stand with joy before the throne"
+          ]
+        },
+        {
+          "name": "Chorus 4",
+          "lines": [
+            "To this I hold, my hope is only Jesus",
+            "All the glory evermore to Him",
+            "When the race is complete, still my lips shall repeat",
+            "Yet not I, but through Christ in me"
+          ]
+        },
+        {
+          "name": "Tag",
+          "lines": [
+            "When the race is complete, still my lips shall repeat",
+            "Yet not I, but through Christ in me",
+            "Yet not I, but through Christ in me",
+            "Yet not I, but through Christ in me"
+          ]
+        }
+      ],
+      "id": "yet-not-i-but-through-christ-in-me-cityalight",
+      "ccli": ""
+    },
+    {
+      "title": "He Will Hold Me Fast",
+      "artist": "Shane & Shane",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "When I fear my faith will fail",
+            "Christ will hold me fast",
+            "When the tempter would prevail",
+            "He will hold me fast",
+            "I could never keep my hold",
+            "Through life's fearful path",
+            "For my love is often cold",
+            "He must hold me fast"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "He will hold me fast",
+            "He will hold me fast",
+            "For my Savior loves me so",
+            "He will hold me fast"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "Those He saves are His delight",
+            "Christ will hold me fast",
+            "Precious in His holy sight",
+            "He will hold me fast",
+            "He'll not let my soul be lost",
+            "His promises shall last",
+            "Bought by Him at such a cost",
+            "He will hold me fast"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "For my life He bled and died",
+            "Christ will hold me fast",
+            "Justice has been satisfied",
+            "He will hold me fast",
+            "Raised with Him to endless life",
+            "He will hold me fast",
+            "'Til our faith is turned to sight",
+            "When He comes at last"
+          ]
+        }
+      ],
+      "id": "he-will-hold-me-fast-shane-shane",
+      "ccli": ""
+    },
+    {
+      "title": "Christ Our Hope In Life And Death",
+      "artist": "Keith & Kristyn Getty",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "What is our hope in life and death?",
+            "Christ alone, Christ alone",
+            "What is our only confidence?",
+            "That our souls to Him belong",
+            "Who holds our days within His hand?",
+            "What comes apart from His command?",
+            "And what will keep us to the end?",
+            "The love of Christ in which we stand"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "O sing hallelujah",
+            "Our hope springs eternal",
+            "O sing hallelujah",
+            "Now and ever we confess",
+            "Christ our hope in life and death"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "What truth can calm the troubled soul?",
+            "God is good, God is good",
+            "Where is His grace and goodness known?",
+            "In our great Redeemer's blood",
+            "Who holds our faith when fears arise?",
+            "Who stands above the stormy trial?",
+            "Who sends the waves that bring us nigh",
+            "Unto the shore, the rock of Christ"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "Unto the grave, what will we sing?",
+            "Christ He lives, Christ He lives",
+            "And what reward will heaven bring?",
+            "Everlasting life with Him",
+            "There we will rise to meet the Lord",
+            "Then sin and death will be destroyed",
+            "And we will feast in endless joy",
+            "When Christ is ours forevermore"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "O sing hallelujah",
+            "Our hope springs eternal",
+            "O sing hallelujah",
+            "Now and ever we confess",
+            "Christ our hope in life and death",
+            "Now and ever we confess",
+            "Christ our hope in life and death"
+          ]
+        }
+      ],
+      "id": "christ-our-hope-in-life-and-death-keith-kristyn-getty",
+      "ccli": ""
+    },
+    {
+      "title": "Before The Throne Of God Above",
+      "artist": "Shane & Shane",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Before the throne of God above",
+            "I have a strong and perfect plea",
+            "A great High Priest whose name is Love",
+            "Who ever lives and pleads for me",
+            "My name is graven on His hands",
+            "My name is written on His heart",
+            "I know that while in heaven He stands",
+            "No tongue can bid me thence depart",
+            "No tongue can bid me thence depart"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "When Satan tempts me to despair",
+            "And tells me of the guilt within",
+            "Upward I look and see Him there",
+            "Who made an end to all my sin",
+            "Because the sinless Saviour died",
+            "My sinful soul is counted free",
+            "For God the Just is satisfied",
+            "To look on Him and pardon me",
+            "To look on Him and pardon me"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Hallelujah, hallelujah",
+            "Praise the One, Risen Son of God"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "Behold Him there, the risen Lamb",
+            "My perfect spotless righteousness",
+            "The great unchangeable I Am",
+            "The King of glory and of grace",
+            "One with Himself I cannot die",
+            "My soul is purchased by His blood",
+            "My life is hid with Christ on high",
+            "With Christ my Saviour and my God",
+            "With Christ my Saviour and my God"
+          ]
+        }
+      ],
+      "id": "before-the-throne-of-god-above-shane-shane",
+      "ccli": ""
+    },
+    {
+      "title": "Come Thou Fount Come Thou King",
+      "artist": "Gateway Worship",
+      "key": "C",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Come Thou fount of every blessing",
+            "Tune my heart to sing Thy grace",
+            "Streams of mercy, never ceasing",
+            "Call for songs of loudest praise",
+            "Teach me some melodious sonnet",
+            "Sung by flaming tongues above",
+            "Praise the mount, I'm fixed upon it",
+            "Mount of Thy redeeming love"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "I was lost in utter darkness",
+            "'Til You came and rescued me",
+            "I was bound by all my sin when",
+            "Your love came and set me free",
+            "Now my soul can sing a new song",
+            "Now my heart has found a home",
+            "Now Your grace is always with me",
+            "And I'll never be alone"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Come Thou Fount, come Thou King",
+            "Come Thou precious Prince of Peace",
+            "Hear Your bride, to You we sing",
+            "Come Thou Fount of every blessing"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "O to grace how great a debtor",
+            "Daily I'm constrained to be",
+            "Let Thy goodness, like a fetter",
+            "Bind my wandering heart to Thee",
+            "Prone to wander, Lord, I feel it",
+            "Prone to leave the God I love",
+            "Here's my heart, Lord, take and seal it",
+            "Seal it for Thy courts above"
+          ]
+        }
+      ],
+      "id": "come-thou-fount-come-thou-king-gateway-worship",
+      "ccli": ""
+    },
+    {
+      "title": "Sing To The King",
+      "artist": "Billy Foote",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Sing to the King who is coming to reign",
+            "Glory to Jesus, the Lamb that was slain",
+            "Life and salvation His empire shall bring",
+            "Joy to the nations when Jesus is King"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "So come let us sing a song",
+            "A song declaring that we belong",
+            "To Jesus, He is all we need",
+            "Lift up a heart of praise",
+            "Sing now with voices raised",
+            "To Jesus, sing to the King"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "For His returning we watch and we pray",
+            "We will be ready the dawn of that day",
+            "We'll join in singing with all the redeemed",
+            "Satan is vanquished and Jesus is King"
+          ]
+        }
+      ],
+      "id": "sing-to-the-king-billy-foote",
+      "ccli": ""
+    },
+    {
+      "title": "Because He Lives (Amen)",
+      "artist": "Matt Maher",
+      "key": "C",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "I believe in the Son",
+            "I believe in the Risen One",
+            "I believe I overcome",
+            "By the power of His blood"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Amen, amen",
+            "I'm alive, I'm alive because He lives",
+            "Amen, amen",
+            "Let my song join the one that never ends",
+            "Because He lives"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "I was dead in the grave",
+            "I was covered in sin and shame",
+            "I heard mercy call my name",
+            "He rolled the stone away"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "Because He lives, I can face tomorrow",
+            "Because He lives, every fear is gone",
+            "I know He holds my life, my future in His hands"
+          ]
+        }
+      ],
+      "id": "because-he-lives-amen-matt-maher",
+      "ccli": ""
     }
   ]
 }
