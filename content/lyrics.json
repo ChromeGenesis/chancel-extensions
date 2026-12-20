@@ -24999,6 +24999,21 @@
       "title": "prayer",
       "artist": "bidemi olaoba",
       "text": "[Intro]\nThe Bible says \"this is the confidence that we have whenever we pray, He hears us\"\n\n[Chorus]\nPrayer wey I pray\nTestimony don show\nPrayer wey I pray\nJehovah don answer me\nPrayer wey I pray\nTestimony don show\nPrayer wey I pray\nJehovah don answer me\n\n[Verse 1]\nWhen I call You\nYou answer me, oh Olorun (God)\nYou answer me\nThere is nothing you cannot do, Olorun (God)\nYou cannot do\nSee my life don turn around oh\nAll because of you\nPrayer wey I pray\nEvidence don show\nWhen I call You\nYou answer me, Olorun (God)\nYou answer me\nThere is nothing You cannot do, Olorun (God)\nYou cannot do\nSee my life don turn around oh\nAll because of You\nPrayer wey I pray\nEvidence don show\n\n[Chorus 2]\nPrayer wey I pray\nTestimony don show\nPrayer wey I pray\nJehovah don answer me\nPrayer wey I pray\nTestimony don show\nPrayer wey I pray\nPapa don answer me\nJehovah don answer me"
+    },
+    {
+      "title": "the blood of jesus",
+      "artist": "traditional nigerian praise",
+      "text": "[Chorus]\nThe blood of Jesus, the blood of Jesus\nSet me free from sin and sorrow\nThe blood of Jesus set me free"
+    },
+    {
+      "title": "behold the lamb that was slain at calvary",
+      "artist": "traditional nigerian praise",
+      "text": "[Chorus]\nBehold the Lamb that was slain at Calvary\nBehold the Lamb that was slain at Calvary\nI've got victory through the blood that was shed at Calvary\nI've got victory through the blood that was shed at Calvary"
+    },
+    {
+      "title": "blessed be your name oh lord",
+      "artist": "pastor e.a. adeboye / rccg",
+      "text": "[Chorus 1]\nBlessed be Your Name\nBlessed be Your Name\nBlessed be Your Name Oh Lord\nHallelujah\nBlessed be Your Name\nBlessed be Your Name\nBlessed be Your Name Oh Lord\n\n[Chorus 2]\nHoly is Your Name\nHoly is Your Name\nHoly is Your Name Oh Lord\nHallelujah\nHoly is Your Name\nHoly is Your Name\nHoly is Your Name Oh Lord\n\n[Chorus 3]\nJesus is Your Name\nJesus is Your Name\nJesus is Your Name Oh Lord\nHallelujah\nJesus is Your Name\nJesus is Your Name\nJesus is Your Name Oh Lord"
     }
   ],
   "songs": [
@@ -41975,6 +41990,89 @@
             "Prayer wey I pray",
             "Papa don answer me",
             "Jehovah don answer me"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-blood-of-jesus-traditional-nigerian-praise",
+      "title": "The Blood of Jesus",
+      "artist": "Traditional Nigerian Praise",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "The blood of Jesus, the blood of Jesus",
+            "Set me free from sin and sorrow",
+            "The blood of Jesus set me free"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behold-the-lamb-that-was-slain-at-calvary-traditional-nigerian-praise",
+      "title": "Behold the Lamb That Was Slain at Calvary",
+      "artist": "Traditional Nigerian Praise",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "Behold the Lamb that was slain at Calvary",
+            "Behold the Lamb that was slain at Calvary",
+            "I've got victory through the blood that was shed at Calvary",
+            "I've got victory through the blood that was shed at Calvary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blessed-be-your-name-oh-lord-pastor-e-a-adeboye-rccg",
+      "title": "Blessed Be Your Name Oh Lord",
+      "artist": "Pastor E.A. Adeboye / RCCG",
+      "key": "C",
+      "ccli": "",
+      "category": "Praise",
+      "sections": [
+        {
+          "name": "Chorus 1",
+          "lines": [
+            "Blessed be Your Name",
+            "Blessed be Your Name",
+            "Blessed be Your Name Oh Lord",
+            "Hallelujah",
+            "Blessed be Your Name",
+            "Blessed be Your Name",
+            "Blessed be Your Name Oh Lord"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Holy is Your Name",
+            "Holy is Your Name",
+            "Holy is Your Name Oh Lord",
+            "Hallelujah",
+            "Holy is Your Name",
+            "Holy is Your Name",
+            "Holy is Your Name Oh Lord"
+          ]
+        },
+        {
+          "name": "Chorus 3",
+          "lines": [
+            "Jesus is Your Name",
+            "Jesus is Your Name",
+            "Jesus is Your Name Oh Lord",
+            "Hallelujah",
+            "Jesus is Your Name",
+            "Jesus is Your Name",
+            "Jesus is Your Name Oh Lord"
           ]
         }
       ]
