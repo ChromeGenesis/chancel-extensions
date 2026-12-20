@@ -2,11 +2,11 @@
   "entries": [
     {
       "url": "https://chancel-extensions.web.app/extensions/lyrics.json",
-      "sha256": "d0853767c66f1adf2876117b30e5912632d6565710f8662e799c96c184f5a224",
+      "sha256": "da02f39f5dcf13a4ee12c23cdf9ece787bbe9135d618774a2be27ddc835eea35",
       "manifest": {
         "id": "chancel-lyrics",
         "name": "Chancel Lyrics",
-        "version": "1.24.0",
+        "version": "1.25.0",
         "author": "Chancel",
         "description": "Lyrics for the bundled song catalog, plus current worship and classic songs missing from the bundle",
         "capabilities": [

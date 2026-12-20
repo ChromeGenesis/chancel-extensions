@@ -25014,6 +25014,11 @@
       "title": "blessed be your name oh lord",
       "artist": "pastor e.a. adeboye / rccg",
       "text": "[Chorus 1]\nBlessed be Your Name\nBlessed be Your Name\nBlessed be Your Name Oh Lord\nHallelujah\nBlessed be Your Name\nBlessed be Your Name\nBlessed be Your Name Oh Lord\n\n[Chorus 2]\nHoly is Your Name\nHoly is Your Name\nHoly is Your Name Oh Lord\nHallelujah\nHoly is Your Name\nHoly is Your Name\nHoly is Your Name Oh Lord\n\n[Chorus 3]\nJesus is Your Name\nJesus is Your Name\nJesus is Your Name Oh Lord\nHallelujah\nJesus is Your Name\nJesus is Your Name\nJesus is Your Name Oh Lord"
+    },
+    {
+      "title": "good",
+      "artist": "okey sokay",
+      "text": "[Chorus]\nJesus, You are so good\nWhat no man can do, You have done for me\nJesus, You are so good\nWhat no man can do, You have done for me\n\n[Verse 1]\nOkwa gi me're nwanyi aga tu'ri ime ey ey ey ey\nOkwa gi bu chukwuoma bu'nna za ekpere\nWhat no man can do, You have done for me\nWhat my father cannot do o, You have done for me\nWhat nobody can do, You have done for me, Jesus ey\n\n[Chorus 2]\nJesus, You are so good\nWhat no man can do, You have done for me\n\n[Bridge]\nWhat no man can do, You have done for me\nWhat no man can do, You have done for me\nWhat my father cannot do, You have done for me\nWhat my mother cannot do, You have done for me\nWhat my brother cannot do, You have done for me\nWhat my sisters cannot do, You have done for me\nWhat no government can do, You have done for me\nWhat no man can do, ey\nYou have done for me"
     }
   ],
   "songs": [
@@ -42073,6 +42078,56 @@
             "Jesus is Your Name",
             "Jesus is Your Name",
             "Jesus is Your Name Oh Lord"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "good-okey-sokay",
+      "title": "Good",
+      "artist": "Okey Sokay",
+      "key": "C",
+      "ccli": "",
+      "category": "Praise",
+      "sections": [
+        {
+          "name": "Chorus",
+          "lines": [
+            "Jesus, You are so good",
+            "What no man can do, You have done for me",
+            "Jesus, You are so good",
+            "What no man can do, You have done for me"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "Okwa gi me're nwanyi aga tu'ri ime ey ey ey ey",
+            "Okwa gi bu chukwuoma bu'nna za ekpere",
+            "What no man can do, You have done for me",
+            "What my father cannot do o, You have done for me",
+            "What nobody can do, You have done for me, Jesus ey"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Jesus, You are so good",
+            "What no man can do, You have done for me"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "What no man can do, You have done for me",
+            "What no man can do, You have done for me",
+            "What my father cannot do, You have done for me",
+            "What my mother cannot do, You have done for me",
+            "What my brother cannot do, You have done for me",
+            "What my sisters cannot do, You have done for me",
+            "What no government can do, You have done for me",
+            "What no man can do, ey",
+            "You have done for me"
           ]
         }
       ]
