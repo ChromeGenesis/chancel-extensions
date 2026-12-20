@@ -24994,6 +24994,11 @@
       "title": "i remember",
       "artist": "elijah oyelade",
       "text": "[Verse 1]\nAs I look around\nI realize it's a new world\nI'm not the man I use to be\nI am not where I use to be\nIt's amazing how you've\nChanged my life completely\nAnd now Lord I testify\nYou've done so much for me\n\n[Chorus]\nI Remember the place\nWhere you brought me from\nLord I thank you\nFor where I am today\nI see you doing\nA new work in my life\nAnd I thank you\nFor the future I see\nAnd I thank you\nFor the future I see\n\n[Verse 2]\nI remember Lord\nI cannot forget\nThe place where you\nBrought me from\nAnd all the things\nYou brought me through\nIt's amazing\nHow you've changed\nMy life completely\nAnd now Lord I testify\nYou've done so much for me\n\n[Verse 3]\nAs I Look ahead\nI can see a brighter day\nThe testimony of yesterday\nGives me faith for a brighter day\nIt's a wonder\nHow you turned my life around\nNow I testify,\nYou have done so much for me\n\n[Chorus 2]\nI Remember the place\nWhere you brought me from\nLord I thank you\nFor where I am today\nI see you doing\nA new work in my life\nAnd I thank you\nFor the future I see\nAnd I thank you\nFor the future I see"
+    },
+    {
+      "title": "prayer",
+      "artist": "bidemi olaoba",
+      "text": "[Intro]\nThe Bible says \"this is the confidence that we have whenever we pray, He hears us\"\n\n[Chorus]\nPrayer wey I pray\nTestimony don show\nPrayer wey I pray\nJehovah don answer me\nPrayer wey I pray\nTestimony don show\nPrayer wey I pray\nJehovah don answer me\n\n[Verse 1]\nWhen I call You\nYou answer me, oh Olorun (God)\nYou answer me\nThere is nothing you cannot do, Olorun (God)\nYou cannot do\nSee my life don turn around oh\nAll because of you\nPrayer wey I pray\nEvidence don show\nWhen I call You\nYou answer me, Olorun (God)\nYou answer me\nThere is nothing You cannot do, Olorun (God)\nYou cannot do\nSee my life don turn around oh\nAll because of You\nPrayer wey I pray\nEvidence don show\n\n[Chorus 2]\nPrayer wey I pray\nTestimony don show\nPrayer wey I pray\nJehovah don answer me\nPrayer wey I pray\nTestimony don show\nPrayer wey I pray\nPapa don answer me\nJehovah don answer me"
     }
   ],
   "songs": [
@@ -41904,6 +41909,72 @@
             "For the future I see",
             "And I thank you",
             "For the future I see"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prayer-bidemi-olaoba",
+      "title": "Prayer",
+      "artist": "Bidemi Olaoba",
+      "key": "C",
+      "ccli": "",
+      "category": "Praise",
+      "sections": [
+        {
+          "name": "Intro",
+          "lines": [
+            "The Bible says \"this is the confidence that we have whenever we pray, He hears us\""
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Prayer wey I pray",
+            "Testimony don show",
+            "Prayer wey I pray",
+            "Jehovah don answer me",
+            "Prayer wey I pray",
+            "Testimony don show",
+            "Prayer wey I pray",
+            "Jehovah don answer me"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "When I call You",
+            "You answer me, oh Olorun (God)",
+            "You answer me",
+            "There is nothing you cannot do, Olorun (God)",
+            "You cannot do",
+            "See my life don turn around oh",
+            "All because of you",
+            "Prayer wey I pray",
+            "Evidence don show",
+            "When I call You",
+            "You answer me, Olorun (God)",
+            "You answer me",
+            "There is nothing You cannot do, Olorun (God)",
+            "You cannot do",
+            "See my life don turn around oh",
+            "All because of You",
+            "Prayer wey I pray",
+            "Evidence don show"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "Prayer wey I pray",
+            "Testimony don show",
+            "Prayer wey I pray",
+            "Jehovah don answer me",
+            "Prayer wey I pray",
+            "Testimony don show",
+            "Prayer wey I pray",
+            "Papa don answer me",
+            "Jehovah don answer me"
           ]
         }
       ]
