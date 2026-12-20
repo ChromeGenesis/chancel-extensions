@@ -19,6 +19,7 @@ These English hymns were added after a review of Nigerian hymn lists and hymnals
 - Hark! The Herald Angels Sing | Charles Wesley | https://www.hymnal.net/en/hymn/h/84
 - He Hideth My Soul | Fanny J. Crosby | https://adventisthymns.com/en/1985/lyrics/520/he-hideth-my-soul
 - Holy, Holy, Holy! Lord God Almighty | Reginald Heber | https://adventisthymns.com/en/1985/lyrics/73/holy-holy-holy
+- How Sweet the Name of Jesus Sounds | John Newton | https://hymnary.org/hymn/LUYH2013/453
 - I Surrender All | Judson W. Van DeVenter | https://www.hymnal.net/en/hymn/h/441
 - Jesus Is All the World to Me | Will L. Thompson | https://www.hymnal.net/en/hymn/h/530
 - Jesus, Keep Me Near the Cross | Fanny J. Crosby | https://www.hymnal.net/en/hymn/h/1059

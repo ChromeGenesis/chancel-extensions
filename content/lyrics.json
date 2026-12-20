@@ -25019,6 +25019,11 @@
       "title": "good",
       "artist": "okey sokay",
       "text": "[Chorus]\nJesus, You are so good\nWhat no man can do, You have done for me\nJesus, You are so good\nWhat no man can do, You have done for me\n\n[Verse 1]\nOkwa gi me're nwanyi aga tu'ri ime ey ey ey ey\nOkwa gi bu chukwuoma bu'nna za ekpere\nWhat no man can do, You have done for me\nWhat my father cannot do o, You have done for me\nWhat nobody can do, You have done for me, Jesus ey\n\n[Chorus 2]\nJesus, You are so good\nWhat no man can do, You have done for me\n\n[Bridge]\nWhat no man can do, You have done for me\nWhat no man can do, You have done for me\nWhat my father cannot do, You have done for me\nWhat my mother cannot do, You have done for me\nWhat my brother cannot do, You have done for me\nWhat my sisters cannot do, You have done for me\nWhat no government can do, You have done for me\nWhat no man can do, ey\nYou have done for me"
+    },
+    {
+      "title": "how sweet the name of jesus sounds",
+      "artist": "john newton",
+      "text": "[Verse 1]\nHow sweet the name of Jesus sounds\nin a believer's ear!\nIt soothes our sorrows, heals our wounds,\nand drives away our fear.\n\n[Verse 2]\nIt makes the wounded spirit whole\nand calms the troubled breast;\n'tis manna to the hungry soul,\nand to the weary, rest.\n\n[Verse 3]\nO Jesus, Shepherd, Guardian, Friend,\nmy Prophet, Priest, and King,\nmy Lord, my Life, my Way, my End,\naccept the praise I bring.\n\n[Verse 4]\nHow weak the effort of my heart,\nhow cold my warmest thought;\nbut when I see you as you are,\nI'll praise you as I ought.\n\n[Verse 5]\nTill then I would your love proclaim\nwith every fleeting breath;\nand may the music of your name\nrefresh my soul in death."
     }
   ],
   "songs": [
@@ -42128,6 +42133,61 @@
             "What no government can do, You have done for me",
             "What no man can do, ey",
             "You have done for me"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-sweet-the-name-of-jesus-sounds-john-newton",
+      "title": "How Sweet the Name of Jesus Sounds",
+      "artist": "John Newton",
+      "key": "C",
+      "ccli": "",
+      "category": "Hymn",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "How sweet the name of Jesus sounds",
+            "in a believer's ear!",
+            "It soothes our sorrows, heals our wounds,",
+            "and drives away our fear."
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "It makes the wounded spirit whole",
+            "and calms the troubled breast;",
+            "'tis manna to the hungry soul,",
+            "and to the weary, rest."
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "O Jesus, Shepherd, Guardian, Friend,",
+            "my Prophet, Priest, and King,",
+            "my Lord, my Life, my Way, my End,",
+            "accept the praise I bring."
+          ]
+        },
+        {
+          "name": "Verse 4",
+          "lines": [
+            "How weak the effort of my heart,",
+            "how cold my warmest thought;",
+            "but when I see you as you are,",
+            "I'll praise you as I ought."
+          ]
+        },
+        {
+          "name": "Verse 5",
+          "lines": [
+            "Till then I would your love proclaim",
+            "with every fleeting breath;",
+            "and may the music of your name",
+            "refresh my soul in death."
           ]
         }
       ]
