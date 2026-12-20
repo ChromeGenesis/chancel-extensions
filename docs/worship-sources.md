@@ -1,0 +1,7 @@
+# Worship song sources
+
+These worship songs were added after operator requests. Each text was taken from the source shown and checked section by section.
+
+- Beyond Me | Yadah | https://cfaithradio.com/you-look-beyond-me-yadah
+- In Moments Like These | David Graham | https://integrityworship.com/songs/in-moments-like-these-maranatha-music
+- I Remember | Elijah Oyelade | https://songsarchive.com/videolyrics-i-remember-by-elijah-oyelade

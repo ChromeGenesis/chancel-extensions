@@ -24979,6 +24979,21 @@
       "title": "majestic sweetness sits enthroned",
       "artist": "samuel stennett",
       "text": "[Verse 1]\nMajestic sweetness sits enthroned\nUpon the Savior's brow;\nHis head with radiant glories crowned,\nHis lips with grace o'erflow.\n\n[Verse 2]\nNo mortal can with Him compare\nAmong the sons of men;\nFairer is He than all the fair\nThat fill the heavenly train.\n\n[Verse 3]\nTo Him I owe my life and breath,\nAnd all the joys I have;\nHe makes me triumph over death,\nAnd saves me from the grave.\n\n[Verse 4]\nTo God, the Father, my abode,\nHe brings my weary feet;\nShows me the glories of my God,\nAnd makes my joys complete.\n\n[Verse 5]\nSince from His bounty I receive\nSuch proofs of love divine,\nHad I a thousand hearts to give,\nLord, they should all be Thine."
+    },
+    {
+      "title": "beyond me",
+      "artist": "yadah",
+      "text": "[Intro]\nIt's one of my favourite songs\nIt's says beyond me\nGod has looked beyond me\n\n[Chorus]\nYou Looked past my sin\nMy guilt, my shame\nAnd poured your Love\nYou looked beyond me oh\nYou looked beyond me oh\nYou Looked past my sin\nMy guilt, my shame\nAnd poured your Love\nYou you looked beyond me oh\nYou looked beyond me oh\n\n[Bridge]\nAnd am the one\nThat you have shown mercy\nYou have shown me mercy\nYou have shown me mercy\nI am the one the one\nThat you have shown mercy\nYou have shown me mercy God\nYou have shown me mercy\n\n[Verse 1]\nI'm the little girl, the lost sheep\nLost in sin and filth\nUnworthy, yet you poured your love\nPoured your love on me\nI was naked and cold\nI needed covering\nFashioned to your taste\nYet you have dressed me\nIn your righteousness alone\n\n[Chorus 2]\nYou Looked past my sin\nMy shame my guilt\nYou poured your Love\nYou looked beyond me, oh\nYou looked beyond me, oh\n\n[Verse 2]\nYou saw my shame and my flaws\nYet you poured your love on me, God\nYou looked beyond me\nBeyond me oh\nYou looked beyond me oh\nAnd I'll sing this song\nYes\n\n[Solo Bridge]\nYes, I'm the one\nThat you have shown mercy\nYou have shown me mercy\nYou have shown me mercy\nSee the Love and the Grace\nThat you Poured\nSo much that I can ever pay for\nYou have shown me mercy God\nYou have shown me mercy\n\n[Outro]\nI am the one\nThat you have shown mercy\nYou have shown me mercy\nYou have shown me mercy"
+    },
+    {
+      "title": "in moments like these",
+      "artist": "david graham",
+      "text": "[Verse 1]\nIn moments like these I sing out a song\nI sing out a love song to Jesus\nIn moments like these I lift up my hands\nI lift up my hands to the Lord\n\n[Chorus]\nSinging I love You Lord\nSinging I love You Lord\nSinging I love You Lord\nI love You"
+    },
+    {
+      "title": "i remember",
+      "artist": "elijah oyelade",
+      "text": "[Verse 1]\nAs I look around\nI realize it's a new world\nI'm not the man I use to be\nI am not where I use to be\nIt's amazing how you've\nChanged my life completely\nAnd now Lord I testify\nYou've done so much for me\n\n[Chorus]\nI Remember the place\nWhere you brought me from\nLord I thank you\nFor where I am today\nI see you doing\nA new work in my life\nAnd I thank you\nFor the future I see\nAnd I thank you\nFor the future I see\n\n[Verse 2]\nI remember Lord\nI cannot forget\nThe place where you\nBrought me from\nAnd all the things\nYou brought me through\nIt's amazing\nHow you've changed\nMy life completely\nAnd now Lord I testify\nYou've done so much for me\n\n[Verse 3]\nAs I Look ahead\nI can see a brighter day\nThe testimony of yesterday\nGives me faith for a brighter day\nIt's a wonder\nHow you turned my life around\nNow I testify,\nYou have done so much for me\n\n[Chorus 2]\nI Remember the place\nWhere you brought me from\nLord I thank you\nFor where I am today\nI see you doing\nA new work in my life\nAnd I thank you\nFor the future I see\nAnd I thank you\nFor the future I see"
     }
   ],
   "songs": [
@@ -41674,6 +41689,221 @@
             "Such proofs of love divine,",
             "Had I a thousand hearts to give,",
             "Lord, they should all be Thine."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beyond-me-yadah",
+      "title": "Beyond Me",
+      "artist": "Yadah",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Intro",
+          "lines": [
+            "It's one of my favourite songs",
+            "It's says beyond me",
+            "God has looked beyond me"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "You Looked past my sin",
+            "My guilt, my shame",
+            "And poured your Love",
+            "You looked beyond me oh",
+            "You looked beyond me oh",
+            "You Looked past my sin",
+            "My guilt, my shame",
+            "And poured your Love",
+            "You you looked beyond me oh",
+            "You looked beyond me oh"
+          ]
+        },
+        {
+          "name": "Bridge",
+          "lines": [
+            "And am the one",
+            "That you have shown mercy",
+            "You have shown me mercy",
+            "You have shown me mercy",
+            "I am the one the one",
+            "That you have shown mercy",
+            "You have shown me mercy God",
+            "You have shown me mercy"
+          ]
+        },
+        {
+          "name": "Verse 1",
+          "lines": [
+            "I'm the little girl, the lost sheep",
+            "Lost in sin and filth",
+            "Unworthy, yet you poured your love",
+            "Poured your love on me",
+            "I was naked and cold",
+            "I needed covering",
+            "Fashioned to your taste",
+            "Yet you have dressed me",
+            "In your righteousness alone"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "You Looked past my sin",
+            "My shame my guilt",
+            "You poured your Love",
+            "You looked beyond me, oh",
+            "You looked beyond me, oh"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "You saw my shame and my flaws",
+            "Yet you poured your love on me, God",
+            "You looked beyond me",
+            "Beyond me oh",
+            "You looked beyond me oh",
+            "And I'll sing this song",
+            "Yes"
+          ]
+        },
+        {
+          "name": "Solo Bridge",
+          "lines": [
+            "Yes, I'm the one",
+            "That you have shown mercy",
+            "You have shown me mercy",
+            "You have shown me mercy",
+            "See the Love and the Grace",
+            "That you Poured",
+            "So much that I can ever pay for",
+            "You have shown me mercy God",
+            "You have shown me mercy"
+          ]
+        },
+        {
+          "name": "Outro",
+          "lines": [
+            "I am the one",
+            "That you have shown mercy",
+            "You have shown me mercy",
+            "You have shown me mercy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-moments-like-these-david-graham",
+      "title": "In Moments Like These",
+      "artist": "David Graham",
+      "key": "D",
+      "ccli": "10082",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "In moments like these I sing out a song",
+            "I sing out a love song to Jesus",
+            "In moments like these I lift up my hands",
+            "I lift up my hands to the Lord"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "Singing I love You Lord",
+            "Singing I love You Lord",
+            "Singing I love You Lord",
+            "I love You"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i-remember-elijah-oyelade",
+      "title": "I Remember",
+      "artist": "Elijah Oyelade",
+      "key": "C",
+      "ccli": "",
+      "category": "Worship",
+      "sections": [
+        {
+          "name": "Verse 1",
+          "lines": [
+            "As I look around",
+            "I realize it's a new world",
+            "I'm not the man I use to be",
+            "I am not where I use to be",
+            "It's amazing how you've",
+            "Changed my life completely",
+            "And now Lord I testify",
+            "You've done so much for me"
+          ]
+        },
+        {
+          "name": "Chorus",
+          "lines": [
+            "I Remember the place",
+            "Where you brought me from",
+            "Lord I thank you",
+            "For where I am today",
+            "I see you doing",
+            "A new work in my life",
+            "And I thank you",
+            "For the future I see",
+            "And I thank you",
+            "For the future I see"
+          ]
+        },
+        {
+          "name": "Verse 2",
+          "lines": [
+            "I remember Lord",
+            "I cannot forget",
+            "The place where you",
+            "Brought me from",
+            "And all the things",
+            "You brought me through",
+            "It's amazing",
+            "How you've changed",
+            "My life completely",
+            "And now Lord I testify",
+            "You've done so much for me"
+          ]
+        },
+        {
+          "name": "Verse 3",
+          "lines": [
+            "As I Look ahead",
+            "I can see a brighter day",
+            "The testimony of yesterday",
+            "Gives me faith for a brighter day",
+            "It's a wonder",
+            "How you turned my life around",
+            "Now I testify,",
+            "You have done so much for me"
+          ]
+        },
+        {
+          "name": "Chorus 2",
+          "lines": [
+            "I Remember the place",
+            "Where you brought me from",
+            "Lord I thank you",
+            "For where I am today",
+            "I see you doing",
+            "A new work in my life",
+            "And I thank you",
+            "For the future I see",
+            "And I thank you",
+            "For the future I see"
           ]
         }
       ]
